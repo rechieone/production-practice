@@ -28,9 +28,10 @@
 
 Проект запускается локально через XAMPP (PHP и MySQL), так как GitHub Pages не выполняет PHP-код. Инструкция по установке и выкладке находится в файле [admin/DEPLOY.md](admin/DEPLOY.md), схема базы данных — в [admin/schema.sql](admin/schema.sql), пример конфигурации — в [admin/config.example.php](admin/config.example.php).
 
-### Демо-версия админки
+## Ссылки
 
-В папке [admin-demo](admin-demo/) находится статическая демонстрация интерфейса админ-панели без подключения к базе данных. Её можно открыть на GitHub Pages.
+- [Сайт «Видеоконтроль.ИИ»](https://rechieone.github.io/production-practice/)
+- [Демо-версия админ-панели](https://rechieone.github.io/production-practice/admin-demo/)
 
 ### Технологии проекта
 
