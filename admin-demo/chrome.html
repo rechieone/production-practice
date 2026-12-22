@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Шапка и подвал · Демо админки Видеоконтроль.ИИ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&amp;family=Onest:wght@600..700&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-page admin-page--workspace">
+<header class="admin-header">
+  <div class="w admin-toolbar">
+    <a class="site-brand admin-brand" href="index.html" aria-label="Видеоконтроль.ИИ — обзор демо-админки">
+      <img src="assets/img/logo-camera-scan.svg" width="30" height="34" alt="">
+      <span>Видеоконтроль<span class="site-brand-accent">.ИИ</span></span>
+    </a>
+    <div class="admin-toolbar-actions">
+      <a class="admin-link admin-link--site" href="preview.html" target="_blank" rel="noopener">Открыть сайт</a>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="admin-shell">
+    <div class="w admin-layout admin-layout--signed-in">
+      <div class="admin-mobilebar">
+    <button type="button" class="admin-menu-toggle" data-admin-nav-open aria-controls="admin-sidebar" aria-expanded="false"><span class="admin-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>Меню</button>
+    <span class="admin-mobile-title">Демо-версия</span>
+  </div>
+  <div class="admin-backdrop" data-admin-nav-close aria-hidden="true"></div>
+  <aside class="admin-sidebar" id="admin-sidebar" aria-label="Боковое меню">
+    <div class="admin-sidebar-head"><span>Меню</span><button type="button" class="admin-sidebar-close" data-admin-nav-close aria-label="Закрыть меню"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <nav class="admin-sections" aria-label="Разделы админки"><div class="admin-nav-group"><p class="admin-nav-title">Работа</p><ul><li><a href="index.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></span><span>Обзор</span></span></a></li><li><a href="requests.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 13h5l2 3h2l2-3h5"/></svg></span><span>Заявки</span></span><span class="admin-nav-badge">3<span class="admin-visually-hidden"> новых</span></span></a></li></ul></div><div class="admin-nav-group"><p class="admin-nav-title">Контент</p><ul><li><a href="pages.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg></span><span>Страницы сайта</span></span></a></li><li><a href="pages.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span>Статьи</span></span></a></li><li><a href="pages.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4-8 4-8-4z"/><path d="m4 12 8 4 8-4M4 17l8 4 8-4"/></svg></span><span>Возможности</span></span></a></li><li><a href="media.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16"/><circle cx="8" cy="9" r="1.5"/><path d="m3 17 5-5 4 4 3-3 6 6"/></svg></span><span>Медиатека</span></span></a></li><li><a href="chrome.html" aria-current="page"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16"/><path d="M3 9h18M3 15h18"/></svg></span><span>Шапка и подвал</span></span></a></li></ul></div><div class="admin-nav-group"><p class="admin-nav-title">Система</p><ul><li><a href="settings.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></span><span>Настройки</span></span></a></li><li><a href="scripts.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13 5l-2 14"/></svg></span><span>Скрипты сайта</span></span></a></li><li><a href="audit.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span>Журнал действий</span></span></a></li></ul></div></nav>
+    <div class="admin-sidebar-footer">
+      <a class="admin-sidebar-site" href="preview.html" target="_blank" rel="noopener">Открыть сайт</a>
+      <div class="admin-sidebar-user">
+        <span class="admin-avatar" aria-hidden="true">A</span>
+        <span class="admin-user-info"><strong>admin</strong><small>Администратор</small></span>
+        <button class="admin-sidebar-logout" type="button" data-demo-action="Это демо-версия: выход отключён" aria-label="Выйти" title="Выйти"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M10 5H5v14h5M14 8l4 4-4 4M18 12H9"/></svg></button>
+      </div>
+    </div>
+  </aside>
+      <div class="admin-main">
+        <div class="admin-topbar">
+          <nav class="admin-breadcrumbs" aria-label="Навигация по разделам">
+            <a href="index.html">Админка</a><span aria-hidden="true">/</span><span aria-current="page">Шапка и подвал</span>
+          </nav>
+          <div class="admin-topbar-actions">
+            <span class="admin-version-chip">Демо-версия</span>
+            <a class="admin-refresh-btn" href="#" data-demo-refresh>Обновить</a>
+          </div>
+        </div>
+        <header class="admin-page-head">
+          <div class="admin-page-heading">
+            <h1>Шапка и подвал</h1>
+            <p class="admin-page-sub">Меню, кнопка и подвал сайта</p>
+          </div>
+          
+        </header>
+        <div class="admin-panel admin-panel--settings"><form class="admin-form admin-chrome-form" data-demo-form>
+    <section class="admin-settings-card" aria-labelledby="chrome-header-title">
+      <div class="admin-settings-card-head"><h2 id="chrome-header-title">Шапка сайта</h2><p>Пункты главного меню и кнопка-призыв в шапке. Телефон и почта меняются в разделе «Настройки».</p></div>
+      <div class="admin-chrome-grid">
+        <div class="admin-field"><label for="header_cta_label">Текст кнопки в шапке</label><input id="header_cta_label" type="text" value="Обсудить задачу" maxlength="80"></div>
+        <div class="admin-field"><label for="header_cta_url">Ссылка кнопки в шапке</label><input id="header_cta_url" type="text" value="brief.html" maxlength="300"></div>
+      </div>
+      <div class="admin-chrome-subhead"><h3>Пункты меню</h3><p>Порядок строк соответствует порядку ссылок в шапке.</p></div>
+      <div class="admin-repeater" data-repeater>
+        <div class="admin-repeater-list" data-repeater-list><div class="admin-repeater-row" data-repeater-row>
+    <div class="admin-field"><input id="header-menu-label-0" name="header_menu_label[]" type="text" value="Как это работает" maxlength="120" placeholder="Название" aria-label="Название"></div>
+    <div class="admin-field"><input id="header-menu-url-0" name="header_menu_url[]" type="text" value="kak-eto-rabotaet.html" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div>
+    <button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button>
+  </div><div class="admin-repeater-row" data-repeater-row>
+    <div class="admin-field"><input id="header-menu-label-1" name="header_menu_label[]" type="text" value="Отрасли" maxlength="120" placeholder="Название" aria-label="Название"></div>
+    <div class="admin-field"><input id="header-menu-url-1" name="header_menu_url[]" type="text" value="sklady.html" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div>
+    <button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button>
+  </div><div class="admin-repeater-row" data-repeater-row>
+    <div class="admin-field"><input id="header-menu-label-2" name="header_menu_label[]" type="text" value="Возможности" maxlength="120" placeholder="Название" aria-label="Название"></div>
+    <div class="admin-field"><input id="header-menu-url-2" name="header_menu_url[]" type="text" value="vozmozhnosti.html" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div>
+    <button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button>
+  </div><div class="admin-repeater-row" data-repeater-row>
+    <div class="admin-field"><input id="header-menu-label-3" name="header_menu_label[]" type="text" value="Статьи" maxlength="120" placeholder="Название" aria-label="Название"></div>
+    <div class="admin-field"><input id="header-menu-url-3" name="header_menu_url[]" type="text" value="stati.html" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div>
+    <button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button>
+  </div><div class="admin-repeater-row" data-repeater-row>
+    <div class="admin-field"><input id="header-menu-label-4" name="header_menu_label[]" type="text" value="О компании" maxlength="120" placeholder="Название" aria-label="Название"></div>
+    <div class="admin-field"><input id="header-menu-url-4" name="header_menu_url[]" type="text" value="o-kompanii.html" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div>
+    <button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button>
+  </div><div class="admin-repeater-row" data-repeater-row>
+    <div class="admin-field"><input id="header-menu-label-5" name="header_menu_label[]" type="text" value="Контакты" maxlength="120" placeholder="Название" aria-label="Название"></div>
+    <div class="admin-field"><input id="header-menu-url-5" name="header_menu_url[]" type="text" value="kontakty.html" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div>
+    <button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button>
+  </div></div>
+        <button type="button" class="admin-btn admin-btn--secondary admin-btn--sm" data-repeater-add>Добавить пункт</button>
+        <template data-repeater-template><div class="admin-repeater-row" data-repeater-row><div class="admin-field"><input name="header_menu_label[]" type="text" maxlength="120" placeholder="Название пункта" aria-label="Название пункта меню"></div><div class="admin-field"><input name="header_menu_url[]" type="text" maxlength="300" placeholder="sklady.html" aria-label="Ссылка пункта меню"></div><button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button></div></template>
+      </div>
+      <p class="admin-field-hint">Ссылки можно указывать относительными (<code>sklady.html</code>), якорями (<code>#contact</code>) или полными <code>https://…</code>.</p>
+    </section>
+    <section class="admin-settings-card" aria-labelledby="chrome-footer-title">
+      <div class="admin-settings-card-head"><h2 id="chrome-footer-title">Подвал сайта</h2><p>Описание, три колонки ссылок и нижняя строка с копирайтом и политикой.</p></div>
+      <div class="admin-field"><label for="footer_description">Описание в подвале</label><textarea id="footer_description" rows="3" maxlength="600">Интеллектуальная система видеоаналитики и собственное приложение мониторинга для предприятий России и СНГ.</textarea></div>
+      <div class="admin-chrome-subhead"><h3>Колонки ссылок</h3><p>Три колонки подвала. Контакты (телефон и почта) подставляются автоматически из настроек.</p></div>
+      <div class="admin-chrome-columns"><section class="admin-chrome-column" aria-label="Колонка подвала 1">
+    <div class="admin-field"><label for="footer_group_title_0">Заголовок колонки 1</label><input id="footer_group_title_0" type="text" value="Отрасли" maxlength="80"></div>
+    <div class="admin-repeater" data-repeater>
+      <div class="admin-repeater-list" data-repeater-list><div class="admin-repeater-row" data-repeater-row>
+    <div class="admin-field"><input id="footer-group-0-label-0" name="footer_group_0_label[]" type="text" value="Склады и логистика" maxlength="120" placeholder="Название" aria-label="Название"></div>
+    <div class="admin-field"><input id="footer-group-0-url-0" name="footer_group_0_url[]" type="text" value="sklady.html" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div>
+    <button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button>
+  </div><div class="admin-repeater-row" data-repeater-row>
+    <div class="admin-field"><input id="footer-group-0-label-1" name="footer_group_0_label[]" type="text" value="Производство и цеха" maxlength="120" placeholder="Название" aria-label="Название"></div>
+    <div class="admin-field"><input id="footer-group-0-url-1" name="footer_group_0_url[]" type="text" value="proizvodstvo.html" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div>
+    <button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button>
+  </div><div class="admin-repeater-row" data-repeater-row>
+    <div class="admin-field"><input id="footer-group-0-label-2" name="footer_group_0_label[]" type="text" value="Розничные магазины" maxlength="120" placeholder="Название" aria-label="Название"></div>
+    <div class="admin-field"><input id="footer-group-0-url-2" name="footer_group_0_url[]" type="text" value="magaziny.html" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div>
+    <button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button>
+  </div><div class="admin-repeater-row" data-repeater-row>
+    <div class="admin-field"><input id="footer-group-0-label-3" name="footer_group_0_label[]" type="text" value="Сельское хозяйство" maxlength="120" placeholder="Название" aria-label="Название"></div>
+    <div class="admin-field"><input id="footer-group-0-url-3" name="footer_group_0_url[]" type="text" value="selskoe-khozyaystvo.html" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div>
+    <button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button>
+  </div></div>
+      <button type="button" class="admin-btn admin-btn--secondary admin-btn--sm" data-repeater-add>Добавить ссылку</button>
+      <template data-repeater-template><div class="admin-repeater-row" data-repeater-row><div class="admin-field"><input name="footer_group_0_label[]" type="text" maxlength="120" placeholder="Название ссылки" aria-label="Название ссылки"></div><div class="admin-field"><input name="footer_group_0_url[]" type="text" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div><button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button></div></template>
+    </div>
+  </section><section class="admin-chrome-column" aria-label="Колонка подвала 2">
+    <div class="admin-field"><label for="footer_group_title_1">Заголовок колонки 2</label><input id="footer_group_title_1" type="text" value="Платформа" maxlength="80"></div>
+    <div class="admin-repeater" data-repeater>
+      <div class="admin-repeater-list" data-repeater-list><div class="admin-repeater-row" data-repeater-row>
+    <div class="admin-field"><input id="footer-group-1-label-0" name="footer_group_1_label[]" type="text" value="Возможности системы" maxlength="120" placeholder="Название" aria-label="Название"></div>
+    <div class="admin-field"><input id="footer-group-1-url-0" name="footer_group_1_url[]" type="text" value="vozmozhnosti.html" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div>
+    <button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button>
+  </div><div class="admin-repeater-row" data-repeater-row>
+    <div class="admin-field"><input id="footer-group-1-label-1" name="footer_group_1_label[]" type="text" value="Как это работает" maxlength="120" placeholder="Название" aria-label="Название"></div>
+    <div class="admin-field"><input id="footer-group-1-url-1" name="footer_group_1_url[]" type="text" value="kak-eto-rabotaet.html" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div>
+    <button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button>
+  </div><div class="admin-repeater-row" data-repeater-row>
+    <div class="admin-field"><input id="footer-group-1-label-2" name="footer_group_1_label[]" type="text" value="Статьи и исследования" maxlength="120" placeholder="Название" aria-label="Название"></div>
+    <div class="admin-field"><input id="footer-group-1-url-2" name="footer_group_1_url[]" type="text" value="stati.html" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div>
+    <button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button>
+  </div><div class="admin-repeater-row" data-repeater-row>
+    <div class="admin-field"><input id="footer-group-1-label-3" name="footer_group_1_label[]" type="text" value="О компании" maxlength="120" placeholder="Название" aria-label="Название"></div>
+    <div class="admin-field"><input id="footer-group-1-url-3" name="footer_group_1_url[]" type="text" value="o-kompanii.html" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div>
+    <button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button>
+  </div></div>
+      <button type="button" class="admin-btn admin-btn--secondary admin-btn--sm" data-repeater-add>Добавить ссылку</button>
+      <template data-repeater-template><div class="admin-repeater-row" data-repeater-row><div class="admin-field"><input name="footer_group_1_label[]" type="text" maxlength="120" placeholder="Название ссылки" aria-label="Название ссылки"></div><div class="admin-field"><input name="footer_group_1_url[]" type="text" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div><button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button></div></template>
+    </div>
+  </section><section class="admin-chrome-column" aria-label="Колонка подвала 3">
+    <div class="admin-field"><label for="footer_group_title_2">Заголовок колонки 3</label><input id="footer_group_title_2" type="text" value="Связаться с нами" maxlength="80"></div>
+    <div class="admin-repeater" data-repeater>
+      <div class="admin-repeater-list" data-repeater-list><div class="admin-repeater-row" data-repeater-row>
+    <div class="admin-field"><input id="footer-group-2-label-0" name="footer_group_2_label[]" type="text" value="Офисы и карта проезда" maxlength="120" placeholder="Название" aria-label="Название"></div>
+    <div class="admin-field"><input id="footer-group-2-url-0" name="footer_group_2_url[]" type="text" value="kontakty.html" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div>
+    <button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button>
+  </div><div class="admin-repeater-row" data-repeater-row>
+    <div class="admin-field"><input id="footer-group-2-label-1" name="footer_group_2_label[]" type="text" value="Посмотреть возможности" maxlength="120" placeholder="Название" aria-label="Название"></div>
+    <div class="admin-field"><input id="footer-group-2-url-1" name="footer_group_2_url[]" type="text" value="vozmozhnosti.html" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div>
+    <button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button>
+  </div></div>
+      <button type="button" class="admin-btn admin-btn--secondary admin-btn--sm" data-repeater-add>Добавить ссылку</button>
+      <template data-repeater-template><div class="admin-repeater-row" data-repeater-row><div class="admin-field"><input name="footer_group_2_label[]" type="text" maxlength="120" placeholder="Название ссылки" aria-label="Название ссылки"></div><div class="admin-field"><input name="footer_group_2_url[]" type="text" maxlength="300" placeholder="sklady.html" aria-label="Ссылка"></div><button type="button" class="admin-btn admin-btn--ghost admin-btn--sm admin-repeater-remove" data-repeater-remove>Удалить</button></div></template>
+    </div>
+  </section></div>
+      <div class="admin-chrome-subhead"><h3>Нижняя строка</h3></div>
+      <div class="admin-chrome-grid">
+        <div class="admin-field"><label for="footer_copyright">Копирайт</label><input id="footer_copyright" type="text" value="© 2026 Видеоконтроль.ИИ. Все права защищены." maxlength="300"></div>
+        <div class="admin-field"><label for="footer_credits">Подпись разработчика</label><input id="footer_credits" type="text" value="Сайт разработан: [название]" maxlength="300"></div>
+        <div class="admin-field"><label for="footer_privacy_label">Текст ссылки на политику</label><input id="footer_privacy_label" type="text" value="Политика обработки персональных данных" maxlength="160"></div>
+        <div class="admin-field"><label for="footer_privacy_url">Ссылка на политику</label><input id="footer_privacy_url" type="text" value="politika.html" maxlength="300"></div>
+      </div>
+    </section>
+    <div class="admin-form-actions"><button class="admin-btn admin-btn--primary" type="submit">Сохранить шапку и подвал</button></div>
+  </form></div>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="admin.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Страницы сайта · Демо админки Видеоконтроль.ИИ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&amp;family=Onest:wght@600..700&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-page admin-page--workspace">
+<header class="admin-header">
+  <div class="w admin-toolbar">
+    <a class="site-brand admin-brand" href="index.html" aria-label="Видеоконтроль.ИИ — обзор демо-админки">
+      <img src="assets/img/logo-camera-scan.svg" width="30" height="34" alt="">
+      <span>Видеоконтроль<span class="site-brand-accent">.ИИ</span></span>
+    </a>
+    <div class="admin-toolbar-actions">
+      <a class="admin-link admin-link--site" href="preview.html" target="_blank" rel="noopener">Открыть сайт</a>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="admin-shell">
+    <div class="w admin-layout admin-layout--signed-in">
+      <div class="admin-mobilebar">
+    <button type="button" class="admin-menu-toggle" data-admin-nav-open aria-controls="admin-sidebar" aria-expanded="false"><span class="admin-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>Меню</button>
+    <span class="admin-mobile-title">Демо-версия</span>
+  </div>
+  <div class="admin-backdrop" data-admin-nav-close aria-hidden="true"></div>
+  <aside class="admin-sidebar" id="admin-sidebar" aria-label="Боковое меню">
+    <div class="admin-sidebar-head"><span>Меню</span><button type="button" class="admin-sidebar-close" data-admin-nav-close aria-label="Закрыть меню"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <nav class="admin-sections" aria-label="Разделы админки"><div class="admin-nav-group"><p class="admin-nav-title">Работа</p><ul><li><a href="index.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></span><span>Обзор</span></span></a></li><li><a href="requests.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 13h5l2 3h2l2-3h5"/></svg></span><span>Заявки</span></span><span class="admin-nav-badge">3<span class="admin-visually-hidden"> новых</span></span></a></li></ul></div><div class="admin-nav-group"><p class="admin-nav-title">Контент</p><ul><li><a href="pages.html" aria-current="page"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg></span><span>Страницы сайта</span></span></a></li><li><a href="pages.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span>Статьи</span></span></a></li><li><a href="pages.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4-8 4-8-4z"/><path d="m4 12 8 4 8-4M4 17l8 4 8-4"/></svg></span><span>Возможности</span></span></a></li><li><a href="media.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16"/><circle cx="8" cy="9" r="1.5"/><path d="m3 17 5-5 4 4 3-3 6 6"/></svg></span><span>Медиатека</span></span></a></li><li><a href="chrome.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16"/><path d="M3 9h18M3 15h18"/></svg></span><span>Шапка и подвал</span></span></a></li></ul></div><div class="admin-nav-group"><p class="admin-nav-title">Система</p><ul><li><a href="settings.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></span><span>Настройки</span></span></a></li><li><a href="scripts.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13 5l-2 14"/></svg></span><span>Скрипты сайта</span></span></a></li><li><a href="audit.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span>Журнал действий</span></span></a></li></ul></div></nav>
+    <div class="admin-sidebar-footer">
+      <a class="admin-sidebar-site" href="preview.html" target="_blank" rel="noopener">Открыть сайт</a>
+      <div class="admin-sidebar-user">
+        <span class="admin-avatar" aria-hidden="true">A</span>
+        <span class="admin-user-info"><strong>admin</strong><small>Администратор</small></span>
+        <button class="admin-sidebar-logout" type="button" data-demo-action="Это демо-версия: выход отключён" aria-label="Выйти" title="Выйти"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M10 5H5v14h5M14 8l4 4-4 4M18 12H9"/></svg></button>
+      </div>
+    </div>
+  </aside>
+      <div class="admin-main">
+        <div class="admin-topbar">
+          <nav class="admin-breadcrumbs" aria-label="Навигация по разделам">
+            <a href="index.html">Админка</a><span aria-hidden="true">/</span><span aria-current="page">Страницы сайта</span>
+          </nav>
+          <div class="admin-topbar-actions">
+            <span class="admin-version-chip">Демо-версия</span>
+            <a class="admin-refresh-btn" href="#" data-demo-refresh>Обновить</a>
+          </div>
+        </div>
+        <header class="admin-page-head">
+          <div class="admin-page-heading">
+            <h1>Страницы сайта</h1>
+            <p class="admin-page-sub">Тексты и SEO-поля страниц сайта</p>
+          </div>
+          
+        </header>
+        <div class="admin-panel admin-panel--editor"><details class="editor-library">
+    <summary class="editor-library-summary"><span class="editor-library-summary-main"><span class="editor-library-heading">Страницы сайта</span><span class="editor-library-current">Выбрано: Контроль касок и жилетов на складе</span></span><span class="editor-library-count" aria-label="Всего страниц: 20">20</span></summary>
+  </details>
+  <details class="editor-history">
+    <summary class="editor-history-summary"><span class="editor-history-heading">История версий</span><span class="editor-history-meta">3 сохранённых версий</span></summary>
+    <div class="editor-history-body"><div class="editor-history-list">
+      <div class="editor-history-item"><div class="editor-history-info"><strong>Версия #3 · Публикация</strong><span>14.12.2026, 16:27 · 6766 симв.</span></div><span class="admin-chip admin-chip--closed">Текущая</span></div>
+      <div class="editor-history-item"><div class="editor-history-info"><strong>Версия #2 · Публикация</strong><span>14.12.2026, 16:26 · 6770 симв.</span></div><button class="admin-btn admin-btn--secondary admin-btn--sm" type="button" data-demo-action="В демо-версии откат версий недоступен">Восстановить</button></div>
+      <div class="editor-history-item"><div class="editor-history-info"><strong>Версия #1 · Исходная версия</strong><span>14.12.2026, 16:26 · 6858 симв.</span></div><button class="admin-btn admin-btn--secondary admin-btn--sm" type="button" data-demo-action="В демо-версии откат версий недоступен">Восстановить</button></div>
+    </div></div>
+  </details>
+  <form class="editor-form" id="demo-editor" onsubmit="return false">
+    <div class="editor-toolbar">
+      <div class="editor-toolbar-main"><span class="admin-chip admin-chip--neutral">Возможность</span><div class="editor-toolbar-title"><strong>Контроль касок и жилетов на складе</strong><span class="editor-file">kontrol-siz.html</span></div></div>
+      <div class="editor-status" id="editor-state" role="status" data-state="clean"><span class="editor-status-dot" aria-hidden="true"></span><span data-editor-state-label>Изменений нет</span></div>
+      <div class="editor-toolbar-actions">
+        <a class="editor-open-link" href="preview.html" target="_blank" rel="noopener">Открыть на сайте</a>
+        <button class="admin-btn admin-btn--secondary admin-btn--sm" id="editor-expand-all" type="button">Развернуть всё</button>
+        <button class="admin-btn admin-btn--secondary admin-btn--sm editor-preview-toggle" id="editor-preview-toggle" type="button" aria-controls="editor-preview-pane" aria-expanded="false"><span data-preview-toggle-label>Предпросмотр</span></button>
+        <button class="admin-btn admin-btn--primary admin-btn--sm" type="button" data-demo-action="Демо-режим: публикация недоступна">Опубликовать</button>
+      </div>
+    </div>
+    <div class="editor-layout">
+      <div class="editor-pane editor-pane--fields">
+        <div class="editor-fields-tools"><label class="admin-visually-hidden" for="editor-field-search">Поиск по полям</label><input id="editor-field-search" type="search" placeholder="Поиск по названию или тексту поля…" autocomplete="off"></div>
+        <div id="editor-fields">
+          <details class="editor-group" open>
+            <summary class="editor-group-summary"><span class="editor-group-title">Контроль касок и жилетов на складе</span><span class="editor-group-count">4</span></summary>
+            <div class="editor-field"><div class="editor-field-head"><label for="d-title">Заголовок</label></div><input id="d-title" type="text" value="Контроль касок и жилетов на складе"></div>
+            <div class="editor-field"><div class="editor-field-head"><label for="d-text">Текст</label></div><textarea id="d-text" rows="3">Склад и производство · Охрана труда. Система в реальном времени проверяет наличие каски и сигнального жилета у сотрудников в рабочей зоне.</textarea></div>
+            <div class="editor-field"><div class="editor-field-head"><label for="d-media">Изображение</label></div>
+              <div class="editor-media-field" data-media-field><div class="editor-media-preview"><img src="assets/img/sclad.jpg" alt=""></div><div class="editor-media-input-row"><input id="d-media" type="text" value="img/sclad.jpg" readonly data-media-input><div class="editor-media-actions"><button type="button" class="admin-btn admin-btn--secondary admin-btn--sm" data-demo-action="В демо-версии медиатека открывается в разделе «Медиатека»">Выбрать из медиатеки</button><button type="button" class="admin-btn admin-btn--ghost admin-btn--sm" data-demo-action="Демо-режим">Очистить</button></div></div></div>
+            </div>
+            <div class="editor-field"><div class="editor-field-head"><label for="d-alt">Описание изображения</label></div><input id="d-alt" type="text" value="Демонстрационный кадр склада с сотрудниками в СИЗ"></div>
+          </details>
+          <details class="editor-group">
+            <summary class="editor-group-summary"><span class="editor-group-title">SEO</span><span class="editor-group-count">2</span></summary>
+            <div class="editor-field"><div class="editor-field-head"><label for="d-seo-title">SEO-заголовок</label><span class="editor-counter">34 / 70</span></div><input id="d-seo-title" type="text" value="Контроль касок и жилетов на складе"><p class="editor-field-hint">Заголовок вкладки и результата поиска. Рекомендуем до 70 символов.</p></div>
+            <div class="editor-field"><div class="editor-field-head"><label for="d-seo-desc">SEO-описание</label><span class="editor-counter">149 / 200</span></div><textarea id="d-seo-desc" rows="2">Подготовили демо проверки средств индивидуальной защиты в складском проходе. Оно показывает, как система видит событие и получает подтверждение.</textarea><p class="editor-field-hint">Краткое описание для поисковиков. Рекомендуем до 200 символов.</p></div>
+          </details>
+        </div>
+      </div>
+      <aside class="editor-pane editor-pane--preview" id="editor-preview-pane" aria-label="Предпросмотр страницы">
+        <div class="editor-preview-head"><strong>Предпросмотр</strong><button class="admin-btn admin-btn--secondary admin-btn--sm" type="button" data-demo-action="Предпросмотр обновляется в полной версии">Обновить</button></div>
+        <div class="editor-preview-frame-wrap"><iframe id="editor-frame" title="Предпросмотр страницы" src="preview.html"></iframe></div>
+        <p class="editor-preview-note">Показывает оформление и содержимое. Изменения попадут на сайт только после нажатия «Опубликовать».</p>
+      </aside>
+    </div>
+  </form></div>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="admin.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>

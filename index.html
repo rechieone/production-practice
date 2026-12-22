@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Видеоконтроль.ИИ — ИИ‑видеоаналитика для производства, складов и ритейла</title>
+  <meta name="description" content="Комплексная система видеоаналитики анализирует поток с ваших камер в реальном времени: контролирует технику безопасности, выявляет дефекты и нарушения, следит за состоянием животных и работой оборудования, а также присылает уведомления о событиях в единое приложение.">
+  <link rel="canonical" href="index.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Видеоконтроль.ИИ">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Видеоконтроль.ИИ — ИИ‑видеоаналитика для производства, складов и ритейла">
+  <meta property="og:description" content="Комплексная система видеоаналитики анализирует поток с ваших камер в реальном времени: контролирует технику безопасности, выявляет дефекты и нарушения, следит за состоянием животных и работой оборудования, а также присылает уведомления о событиях в единое приложение.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&amp;family=Onest:wght@600..700&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="home-page">
+
+<div class="top-bar">
+    <div class="w">
+      <div class="top-left">
+        <div class="city-pick">
+          <span>Ваш город:</span>
+          <button class="city-btn" id="cityBtn" type="button" aria-controls="cityDrop" aria-expanded="false"><span class="sr-only">Выбрать город: </span><span id="cityLabel">Москва</span><span class="city-caret" aria-hidden="true">▾</span></button>
+          <div class="city-drop" id="cityDrop">
+            <button type="button" class="act" data-city="Москва">Москва</button>
+            <button type="button" data-city="Санкт-Петербург">Санкт-Петербург</button>
+            <button type="button" data-city="Уфа">Уфа</button>
+            <button type="button" data-city="Екатеринбург">Екатеринбург</button>
+            <button type="button" data-city="Казань">Казань</button>
+            <button type="button" data-city="Новосибирск">Новосибирск</button>
+            <button type="button" data-city="Оренбург">Оренбург</button>
+            <button type="button" data-city="Челябинск">Челябинск</button>
+            <button type="button" data-city="Самара">Самара</button>
+            <button type="button" data-city="Ростов-на-Дону">Ростов-на-Дону</button>
+            <button type="button" data-city="Краснодар">Краснодар</button>
+            <button type="button" data-city="Нижний Новгород">Нижний Новгород</button>
+            <button type="button" data-city="Воронеж">Воронеж</button>
+            <button type="button" data-city="Пермь">Пермь</button>
+          </div>
+        </div>
+      </div>
+      <div class="top-right">
+        <a class="top-link" href="mailto:info@videocontrol-ai.ru">info@videocontrol-ai.ru</a>
+        <a class="top-link" href="tel:+78005553535">+7 (800) 555-35-35</a>
+      </div>
+    </div>
+  </div>
+
+<header class="top">
+  <div class="main-head">
+    <div class="w">
+      <a class="logo-link" href="index.html">
+        <span class="site-brand"><img src="img/logo-camera-scan.svg" alt="" width="40" height="44"><span>Видеоконтроль<span class="site-brand-accent">.ИИ</span></span></span>
+      </a>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav">☰ Меню</button>
+
+      <nav id="nav">
+        <a href="kak-eto-rabotaet.html">Как это работает</a>
+        <a href="sklady.html">Отрасли</a>
+        <a href="vozmozhnosti.html">Возможности</a>
+        <a href="stati.html">Статьи</a>
+        <a href="o-kompanii.html">О компании</a>
+        <a href="kontakty.html">Контакты</a>
+        <a class="btn" href="brief.html">Обсудить задачу</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <video id="heroVideo" class="on" muted playsinline preload="metadata"
+        poster="video/1-sklad.jpg" src="video/1-sklad.mp4"></video>
+    </div>
+
+    <div class="w">
+      <div class="grid-12 hero-align">
+        <div class="col-8">
+          <h1>ИИ‑видеоаналитика <span>для производства, складов и ритейла</span></h1>
+          <p class="lead">Комплексная система видеоаналитики анализирует поток с ваших камер в реальном времени: контролирует технику безопасности, выявляет дефекты и нарушения, следит за состоянием животных и работой оборудования, а также присылает уведомления о событиях в единое приложение.</p>
+
+          <div class="hero-pills">
+            <div class="hero-pill"><b>✓</b> Меньше нарушений техники безопасности</div>
+            <div class="hero-pill"><b>✓</b> Снижение потерь от простоев на складе и в производстве</div>
+            <div class="hero-pill"><b>✓</b> Меньше потерь в торговых зонах — контроль полок и касс</div>
+          </div>
+
+          <div class="row hero-actions">
+            <a class="btn" href="brief.html">Рассчитать проект</a>
+            <a class="btn o" href="#portal">Посмотреть приложение в работе</a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec light">
+    <div class="w">
+      <div class="grid-12 home-metrics">
+        <div class="col-3">
+          <div class="grid-card navy">
+            <span class="stat-num">До 40 камер</span>
+            <p class="u-m-0">Подключается к одному системному блоку и проверяет все зоны в реальном времени</p>
+          </div>
+        </div>
+        <div class="col-3">
+          <div class="grid-card tint">
+            <span class="stat-num">13 ГБ/год</span>
+            <p class="u-text-muted u-m-0">Занимает архив снимков при 100 событиях в день</p>
+          </div>
+        </div>
+        <div class="col-3">
+          <div class="grid-card tint">
+            <span class="stat-num">От 14 дней</span>
+            <p class="u-text-muted u-m-0">Запуск пилотного контура на ваших текущих камерах</p>
+          </div>
+        </div>
+        <div class="col-3">
+          <div class="grid-card tint">
+            <span class="stat-num">24 / 7</span>
+            <p class="u-text-muted u-m-0">Непрерывный контроль смен без усталости оператора</p>
+          </div>
+        </div>
+      </div>
+
+      <span class="eyebrow">Диагностика процессов</span>
+      <h2>Почему обычные камеры не спасают от потерь</h2>
+      <p class="lead">Без компьютерного зрения система видеонаблюдения работает только как архив для разбора уже случившихся проблем.</p>
+
+      <div class="grid-12">
+        <div class="col-4">
+          <div class="grid-card">
+            <span class="badge-red">ПРОБЛЕМА 01</span>
+            <h3>Записи смотрят постфактум</h3>
+            <p class="u-text-muted u-m-0">Архив открывают только после недостачи или травмы. Предотвратить инцидент в моменте невозможно.</p>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="grid-card">
+            <span class="badge-red">ПРОБЛЕМА 02</span>
+            <h3>Слепые зоны контроля</h3>
+            <p class="u-text-muted u-m-0">Мастер смены и служба охраны труда не могут одновременно контролировать все рампы, цеха и зоны отдыха.</p>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="grid-card">
+            <span class="badge-red">ПРОБЛЕМА 03</span>
+            <h3>Скрытые простои</h3>
+            <p class="u-text-muted u-m-0">Задержки погрузки, нарушения регламента и брак на линии накапливаются неделями без оцифровки.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt">
+    <div class="w" data-demo>
+      <span class="eyebrow">Компьютерное зрение</span>
+      <h2>Как нейросеть распознаёт события в кадре</h2>
+      <p class="lead">Переключайте зоны объекта — покажем типичные события, которые фиксирует система.</p>
+
+      <div class="seg">
+        <button class="chip" type="button" aria-pressed="true">Склад</button>
+        <button class="chip" type="button" aria-pressed="false">Цех</button>
+        <button class="chip" type="button" aria-pressed="false">Линия</button>
+      </div>
+
+      <div class="grid-12">
+        <div class="col-7">
+          <div class="frame" id="fr"></div>
+        </div>
+        <div class="col-5">
+          <div id="evs"></div>
+          <p style="font-size:var(--fs-small);color:var(--text-muted)">Демонстрационные кадры работы алгоритмов детекции.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec light" id="portal">
+    <div class="w">
+      <span class="eyebrow">Собственное приложение мониторинга</span>
+      <h2>Единая программа для наблюдения за камерами и уведомлений</h2>
+      <p class="lead">Никаких сторонних мессенджеров и утечек данных: все видеопотоки, ИИ-рамки детекции и мгновенные оповещения о нарушениях приходят в ваше фирменное приложение. Попробуйте переключить камеры прямо здесь:</p>
+
+      <div class="app-showcase">
+        <div class="app-bar">
+          <div class="u-app-toolbar-group">
+            <b>Видеоконтроль.ИИ • Рабочее место оператора</b>
+            <span class="app-badge">Локальный сервер: ONLINE</span>
+          </div>
+          <span class="app-badge">Камер подключено: 4 / 40</span>
+        </div>
+
+        <div class="app-layout">
+          <div class="app-nav">
+            <button class="app-tab act" type="button" data-apptab="live">📹 Живой просмотр</button>
+            <button class="app-tab" type="button" data-apptab="alerts">🔔 Лента нарушений (3)</button>
+            <button class="app-tab" type="button" data-apptab="archive">🗂 Архив стоп-кадров</button>
+            <button class="app-tab" type="button" data-apptab="stats">📊 Сводка за смену</button>
+          </div>
+
+          <div class="app-center" id="appCenter">
+            <div class="app-cam-head">
+              <b id="appCamName" class="u-app-camera-name">CAM-01 • Склад (Зона погрузки)</b>
+              <button class="chip u-app-toggle" id="appAiToggle" type="button" aria-pressed="true">ИИ-детекция: ВКЛ</button>
+            </div>
+            <div class="app-screen" id="appScreen"></div>
+            <div class="app-toast" id="appToast"></div>
+          </div>
+
+          <div class="app-devices">
+            <b class="u-app-device-heading">Список устройств</b>
+            <input class="app-search" id="appSearch" type="text" placeholder="Поиск камеры...">
+            <div id="appCamList"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt home-industries">
+    <div class="w">
+      <span class="eyebrow">Отраслевые решения</span>
+      <h2>Масштабируемая система под задачи вашего бизнеса</h2>
+      <p class="lead">Выберите отрасль, чтобы изучить интерактивную схему точек контроля и ключевые метрики:</p>
+
+      <div class="grid-12">
+        <div class="col-6">
+          <a class="grid-card navy" href="sklady.html">
+            <span class="badge-blue">Приоритетное направление</span>
+            <h3>Склады и логистика</h3>
+            <p class="u-m-0">Контроль СИЗ, погрузчиков, погрузки на рампах, распознавание номеров на КПП и подсчёт паллет.</p>
+          </a>
+        </div>
+        <div class="col-6">
+          <a class="grid-card navy" href="proizvodstvo.html">
+            <span class="badge-blue">Приоритетное направление</span>
+            <h3>Производство и цеха</h3>
+            <p class="u-m-0">Контроль размеров и дефектов на конвейере, опасных зон у станков и соблюдения регламентов.</p>
+          </a>
+        </div>
+        <div class="col-6">
+          <a class="grid-card" href="magaziny.html">
+            <span class="badge-blue">Ритейл</span>
+            <h3>Розничные магазины</h3>
+            <p class="u-text-muted u-m-0">Антивор, контроль кассовых зон, подсобных помещений и выкладки товара на полках.</p>
+          </a>
+        </div>
+        <div class="col-6">
+          <a class="grid-card" href="selskoe-khozyajstvo.html">
+            <span class="badge-blue">АПК</span>
+            <h3>Сельское хозяйство</h3>
+            <p class="u-text-muted u-m-0">Раннее выявление заболеваний и отклонений в поведении животных на фермах.</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-cols">
+      <div>
+        <a class="foot-logo" href="index.html">
+          <span class="site-brand"><img src="img/logo-camera-scan.svg" alt="" width="40" height="44"><span>Видеоконтроль<span class="site-brand-accent">.ИИ</span></span></span>
+        </a>
+        <p class="foot-desc">Интеллектуальная система видеоаналитики и собственное приложение мониторинга для предприятий России и СНГ.</p>
+      </div>
+
+      <div>
+        <h4>Отрасли</h4>
+        <ul>
+          <li><a href="sklady.html">Склады и логистика</a></li>
+          <li><a href="proizvodstvo.html">Производство и цеха</a></li>
+          <li><a href="magaziny.html">Розничные магазины</a></li>
+          <li><a href="selskoe-khozyajstvo.html">Сельское хозяйство</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Платформа</h4>
+        <ul>
+          <li><a href="vozmozhnosti.html">Возможности системы</a></li>
+          <li><a href="kak-eto-rabotaet.html">Как это работает</a></li>
+          <li><a href="stati.html">Статьи и исследования</a></li>
+          <li><a href="o-kompanii.html">О компании</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Связаться с нами</h4>
+        <a class="foot-contact-link" href="tel:+78005553535">+7 (800) 555-35-35</a>
+        <a class="foot-contact-link" href="mailto:info@videocontrol-ai.ru">info@videocontrol-ai.ru</a>
+        <ul class="u-mt-16">
+          <li><a href="kontakty.html">Офисы и карта проезда</a></li>
+          <li><a href="vozmozhnosti.html">Посмотреть возможности</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="fine">
+      <div class="foot-legal">
+        <span>© 2026 Видеоконтроль.ИИ. Все права защищены.</span>
+        <a href="politika.html">Политика обработки персональных данных</a>
+      </div>
+      <div class="foot-credits">
+        <span>Сайт разработан: [название]</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+<script src="js/hero-video.js" defer></script>
+<script src="js/script.js" defer></script>
+</body>
+</html>

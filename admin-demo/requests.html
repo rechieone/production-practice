@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заявки · Демо админки Видеоконтроль.ИИ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&amp;family=Onest:wght@600..700&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-page admin-page--workspace">
+<header class="admin-header">
+  <div class="w admin-toolbar">
+    <a class="site-brand admin-brand" href="index.html" aria-label="Видеоконтроль.ИИ — обзор демо-админки">
+      <img src="assets/img/logo-camera-scan.svg" width="30" height="34" alt="">
+      <span>Видеоконтроль<span class="site-brand-accent">.ИИ</span></span>
+    </a>
+    <div class="admin-toolbar-actions">
+      <a class="admin-link admin-link--site" href="preview.html" target="_blank" rel="noopener">Открыть сайт</a>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="admin-shell">
+    <div class="w admin-layout admin-layout--signed-in">
+      <div class="admin-mobilebar">
+    <button type="button" class="admin-menu-toggle" data-admin-nav-open aria-controls="admin-sidebar" aria-expanded="false"><span class="admin-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>Меню</button>
+    <span class="admin-mobile-title">Демо-версия</span>
+  </div>
+  <div class="admin-backdrop" data-admin-nav-close aria-hidden="true"></div>
+  <aside class="admin-sidebar" id="admin-sidebar" aria-label="Боковое меню">
+    <div class="admin-sidebar-head"><span>Меню</span><button type="button" class="admin-sidebar-close" data-admin-nav-close aria-label="Закрыть меню"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <nav class="admin-sections" aria-label="Разделы админки"><div class="admin-nav-group"><p class="admin-nav-title">Работа</p><ul><li><a href="index.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></span><span>Обзор</span></span></a></li><li><a href="requests.html" aria-current="page"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 13h5l2 3h2l2-3h5"/></svg></span><span>Заявки</span></span><span class="admin-nav-badge">3<span class="admin-visually-hidden"> новых</span></span></a></li></ul></div><div class="admin-nav-group"><p class="admin-nav-title">Контент</p><ul><li><a href="pages.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg></span><span>Страницы сайта</span></span></a></li><li><a href="pages.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span>Статьи</span></span></a></li><li><a href="pages.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4-8 4-8-4z"/><path d="m4 12 8 4 8-4M4 17l8 4 8-4"/></svg></span><span>Возможности</span></span></a></li><li><a href="media.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16"/><circle cx="8" cy="9" r="1.5"/><path d="m3 17 5-5 4 4 3-3 6 6"/></svg></span><span>Медиатека</span></span></a></li><li><a href="chrome.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16"/><path d="M3 9h18M3 15h18"/></svg></span><span>Шапка и подвал</span></span></a></li></ul></div><div class="admin-nav-group"><p class="admin-nav-title">Система</p><ul><li><a href="settings.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></span><span>Настройки</span></span></a></li><li><a href="scripts.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13 5l-2 14"/></svg></span><span>Скрипты сайта</span></span></a></li><li><a href="audit.html"><span class="admin-nav-link"><span class="admin-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span>Журнал действий</span></span></a></li></ul></div></nav>
+    <div class="admin-sidebar-footer">
+      <a class="admin-sidebar-site" href="preview.html" target="_blank" rel="noopener">Открыть сайт</a>
+      <div class="admin-sidebar-user">
+        <span class="admin-avatar" aria-hidden="true">A</span>
+        <span class="admin-user-info"><strong>admin</strong><small>Администратор</small></span>
+        <button class="admin-sidebar-logout" type="button" data-demo-action="Это демо-версия: выход отключён" aria-label="Выйти" title="Выйти"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M10 5H5v14h5M14 8l4 4-4 4M18 12H9"/></svg></button>
+      </div>
+    </div>
+  </aside>
+      <div class="admin-main">
+        <div class="admin-topbar">
+          <nav class="admin-breadcrumbs" aria-label="Навигация по разделам">
+            <a href="index.html">Админка</a><span aria-hidden="true">/</span><span aria-current="page">Заявки</span>
+          </nav>
+          <div class="admin-topbar-actions">
+            <span class="admin-version-chip">Демо-версия</span>
+            <a class="admin-refresh-btn" href="#" data-demo-refresh>Обновить</a>
+          </div>
+        </div>
+        <header class="admin-page-head">
+          <div class="admin-page-heading">
+            <h1>Заявки</h1>
+            <p class="admin-page-sub">Обращения с форм сайта и брифов</p>
+          </div>
+          
+        </header>
+        <div class="admin-panel admin-panel--requests"><div class="admin-requests-layout" data-demo-requests>
+    <section class="admin-requests-list-pane" id="requests-list" aria-label="Список заявок">
+      <form class="admin-filters" data-demo-filter-form aria-label="Фильтры заявок">
+        <div class="admin-filter-field"><label for="requests-q">Поиск</label><input id="requests-q" type="search" placeholder="Имя, телефон, email, компания…" autocomplete="off"></div>
+        <div class="admin-filter-grid">
+          <div class="admin-filter-field admin-filter-field--wide"><label for="requests-source">Источник</label><select id="requests-source" name="source"><option value="">Все источники</option><option value="brief">Бриф</option><option value="contact">Форма контактов</option></select></div>
+          <div class="admin-filter-field"><label for="requests-from">С даты</label><input id="requests-from" type="date"></div>
+          <div class="admin-filter-field"><label for="requests-to">По дату</label><input id="requests-to" type="date"></div>
+        </div>
+        <div class="admin-filter-actions">
+          <button class="admin-btn admin-btn--primary admin-btn--sm" type="button" data-demo-action="В демо-версии фильтры работают в упрощённом виде: используйте вкладки и поиск">Найти</button>
+          <a class="admin-btn admin-btn--ghost admin-btn--sm admin-export-link" href="#" data-demo-action="В демо-версии экспорт CSV недоступен">Экспорт CSV</a>
+        </div>
+      </form>
+      <nav class="admin-status-tabs" aria-label="Фильтр по статусу"><a class="admin-status-tab is-active" href="#" data-demo-tab="all" aria-current="true">Все <span class="admin-tab-count" data-tab-count>6</span></a><a class="admin-status-tab" href="#" data-demo-tab="new" aria-current="false">Новые <span class="admin-tab-count" data-tab-count>3</span></a><a class="admin-status-tab" href="#" data-demo-tab="in_progress" aria-current="false">В работе <span class="admin-tab-count" data-tab-count>2</span></a><a class="admin-status-tab" href="#" data-demo-tab="closed" aria-current="false">Закрытые <span class="admin-tab-count" data-tab-count>1</span></a></nav>
+      <div class="admin-list-summary"><span id="demo-list-summary">Показано 1–6 из 6</span></div>
+      <div class="admin-request-list" id="demo-request-list"><a class="admin-request-item is-selected" href="#" data-request-id="6" data-status="new" data-detail-id="6" data-search="игорь ветров +7 (916) 244-18-03 i.vetrov@severny-produkt.ru " aria-current="true">
+    <span class="admin-request-item-top"><span class="admin-chip admin-chip--neutral">Бриф</span><span class="admin-chip admin-chip--new" data-status-chip>Новая</span></span>
+    <span class="admin-request-item-name">Игорь Ветров</span>
+    <span class="admin-request-item-bottom"><span>+7 (916) 244-18-03</span><time>14.12.2026, 15:20</time></span>
+  </a><a class="admin-request-item" href="#" data-request-id="5" data-status="in_progress" data-detail-id="5" data-search="марина соколова +7 (903) 771-02-55 m.sokolova@logistik-plus.ru здравствуйте! интересует контроль погрузки на складе, 2 дока, 8 камер. хотим пилот на одной неделе. когда можно обсудить?">
+    <span class="admin-request-item-top"><span class="admin-chip admin-chip--neutral">Форма контактов</span><span class="admin-chip admin-chip--in_progress" data-status-chip>В работе</span></span>
+    <span class="admin-request-item-name">Марина Соколова</span>
+    <span class="admin-request-item-bottom"><span>+7 (903) 771-02-55</span><time>14.12.2026, 13:10</time></span>
+  </a><a class="admin-request-item" href="#" data-request-id="4" data-status="new" data-detail-id="4" data-search="алексей ким +7 (925) 310-88-24 kim@agroholding.ru ">
+    <span class="admin-request-item-top"><span class="admin-chip admin-chip--neutral">Бриф</span><span class="admin-chip admin-chip--new" data-status-chip>Новая</span></span>
+    <span class="admin-request-item-name">Алексей Ким</span>
+    <span class="admin-request-item-bottom"><span>+7 (925) 310-88-24</span><time>14.12.2026, 11:03</time></span>
+  </a><a class="admin-request-item" href="#" data-request-id="3" data-status="new" data-detail-id="3" data-search="анна лебедева +7 (926) 880-97-07 a.lebedeva@retail-group.ru просим прислать коммерческое предложение на 35 магазинов. есть вопросы по интеграции с 1с.">
+    <span class="admin-request-item-top"><span class="admin-chip admin-chip--neutral">Форма контактов</span><span class="admin-chip admin-chip--new" data-status-chip>Новая</span></span>
+    <span class="admin-request-item-name">Анна Лебедева</span>
+    <span class="admin-request-item-bottom"><span>+7 (926) 880-97-07</span><time>13.12.2026, 09:15</time></span>
+  </a><a class="admin-request-item" href="#" data-request-id="2" data-status="in_progress" data-detail-id="2" data-search="дмитрий орлов +7 (925) 505-33-11 d.orlov@promtech.ru ">
+    <span class="admin-request-item-top"><span class="admin-chip admin-chip--neutral">Бриф</span><span class="admin-chip admin-chip--in_progress" data-status-chip>В работе</span></span>
+    <span class="admin-request-item-name">Дмитрий Орлов</span>
+    <span class="admin-request-item-bottom"><span>+7 (925) 505-33-11</span><time>12.12.2026, 11:05</time></span>
+  </a><a class="admin-request-item" href="#" data-request-id="1" data-status="closed" data-detail-id="1" data-search="ольга петрова +7 (985) 640-19-72 o.petrova@retail-group.ru спасибо за расчёт, вернёмся к проекту в следующем квартале.">
+    <span class="admin-request-item-top"><span class="admin-chip admin-chip--neutral">Форма контактов</span><span class="admin-chip admin-chip--closed" data-status-chip>Закрыта</span></span>
+    <span class="admin-request-item-name">Ольга Петрова</span>
+    <span class="admin-request-item-bottom"><span>+7 (985) 640-19-72</span><time>10.12.2026, 14:28</time></span>
+  </a></div>
+      <p class="admin-empty admin-empty--list" id="demo-request-empty" hidden>По выбранным условиям заявок не найдено.</p>
+    </section>
+    <section class="admin-requests-detail-pane" id="request-detail" aria-label="Выбранная заявка" tabindex="-1">
+      <article class="admin-request-detail demo-request-detail" data-detail-id="6">
+    <div class="admin-request-detail-head">
+      <div class="admin-request-detail-labels">
+        <span class="admin-chip admin-chip--neutral">Бриф</span>
+        <span class="admin-chip admin-chip--new" data-status-chip>Новая</span>
+        <time>14.12.2026, 15:20</time>
+      </div>
+      <h2>Игорь Ветров</h2>
+      <p class="admin-request-contacts"><a href="tel:+79162441803">+7 (916) 244-18-03</a><span aria-hidden="true">·</span><a href="mailto:i.vetrov@severny-produkt.ru">i.vetrov@severny-produkt.ru</a></p>
+    </div>
+    <div class="admin-request-actions" role="group" aria-label="Быстрые действия">
+      <a class="admin-btn admin-btn--secondary admin-btn--sm" href="tel:+79162441803">Позвонить</a>
+      <a class="admin-btn admin-btn--secondary admin-btn--sm" href="mailto:i.vetrov@severny-produkt.ru">Написать</a>
+      <button class="admin-btn admin-btn--secondary admin-btn--sm" type="button" data-demo-action="В демо-версии копирование отключено">Скопировать</button>
+      <button class="admin-btn admin-btn--secondary admin-btn--sm" type="button" data-demo-action="В демо-версии печать отключена">Печать</button>
+    </div>
+    <ul class="admin-brief-facts" aria-label="Кратко об объекте"><li>Производство</li><li>4 500 м²</li><li>1 площадка</li><li>85 чел.</li></ul><div class="admin-needs-attention" role="note"><strong>Нужно уточнить</strong><ul class="admin-needs-list"><li>Производитель</li></ul></div><div class="admin-brief-blocks"><details class="admin-brief-accordion" open><summary><span class="admin-accordion-title">Объект</span><span class="admin-accordion-count">6</span></summary><dl class="admin-brief-answers"><div><dt>Отрасль</dt><dd>Производство</dd></div><div><dt>Уточнение отрасли</dt><dd>Пищевое производство</dd></div><div><dt>Площадки</dt><dd>Одна</dd></div><div><dt>Площадь, м²</dt><dd>4500</dd></div><div><dt>Зон для контроля</dt><dd>12</dd></div><div><dt>Сотрудников</dt><dd>85</dd></div></dl></details><details class="admin-brief-accordion"><summary><span class="admin-accordion-title">Задачи</span><span class="admin-accordion-count">1</span></summary><dl class="admin-brief-answers"><div><dt>Задачи отрасли</dt><dd>Контроль СИЗ · Контроль погрузки</dd></div></dl></details><details class="admin-brief-accordion"><summary><span class="admin-accordion-title">Видеонаблюдение</span><span class="admin-accordion-count">2</span></summary><dl class="admin-brief-answers"><div><dt>Камеры есть</dt><dd>Да</dd></div><div><dt>Камер на контроль</dt><dd>24</dd></div></dl></details><details class="admin-brief-accordion"><summary><span class="admin-accordion-title">Контакт</span><span class="admin-accordion-count">3</span></summary><dl class="admin-brief-answers"><div><dt>Компания</dt><dd>ООО «Северный продукт»</dd></div><div><dt>Должность</dt><dd>Директор по производству</dd></div><div><dt>Способ связи</dt><dd>Телефон</dd></div></dl></details></div>
+    <section class="admin-request-crm" aria-labelledby="crm-title-6">
+      <h3 id="crm-title-6">Ответственный и заметка</h3>
+      <form class="admin-meta-form" data-demo-form>
+        <div class="admin-meta-grid">
+          <div class="admin-field"><label for="manager-6">Ответственный</label><input id="manager-6" name="manager" type="text" value="" placeholder="Имя менеджера"></div>
+          <div class="admin-field admin-field--wide"><label for="note-6">Заметка</label><textarea id="note-6" name="note" rows="3" placeholder="Комментарий по заявке…"></textarea></div>
+        </div>
+        <div class="admin-form-actions"><button class="admin-btn admin-btn--secondary admin-btn--sm" type="submit">Сохранить заметку</button></div>
+      </form>
+    </section>
+    <details class="admin-copy-details"><summary>Текст заявки для копирования</summary><textarea readonly rows="5">Игорь Ветров
++7 (916) 244-18-03 · i.vetrov@severny-produkt.ru</textarea></details>
+    <form class="admin-status-form" data-demo-status>
+      <div class="admin-status-field"><label for="status-6">Статус заявки</label><select name="status" id="status-6"><option value="new" selected>Новая</option><option value="in_progress">В работе</option><option value="closed">Закрыта</option></select></div>
+      <button class="admin-btn admin-btn--primary admin-btn--sm" type="submit">Сохранить статус</button>
+    </form>
+    <details class="admin-status-history"><summary><span>История статусов</span><span class="editor-group-count">0</span></summary><div class="admin-status-history-body"><p class="admin-status-history-empty">Статус заявки ещё не менялся.</p></div></details>
+  </article>
+<article class="admin-request-detail demo-request-detail" data-detail-id="5" hidden>
+    <div class="admin-request-detail-head">
+      <div class="admin-request-detail-labels">
+        <span class="admin-chip admin-chip--neutral">Форма контактов</span>
+        <span class="admin-chip admin-chip--in_progress" data-status-chip>В работе</span>
+        <time>14.12.2026, 13:10</time>
+      </div>
+      <h2>Марина Соколова</h2>
+      <p class="admin-request-contacts"><a href="tel:+79037710255">+7 (903) 771-02-55</a><span aria-hidden="true">·</span><a href="mailto:m.sokolova@logistik-plus.ru">m.sokolova@logistik-plus.ru</a></p>
+    </div>
+    <div class="admin-request-actions" role="group" aria-label="Быстрые действия">
+      <a class="admin-btn admin-btn--secondary admin-btn--sm" href="tel:+79037710255">Позвонить</a>
+      <a class="admin-btn admin-btn--secondary admin-btn--sm" href="mailto:m.sokolova@logistik-plus.ru">Написать</a>
+      <button class="admin-btn admin-btn--secondary admin-btn--sm" type="button" data-demo-action="В демо-версии копирование отключено">Скопировать</button>
+      <button class="admin-btn admin-btn--secondary admin-btn--sm" type="button" data-demo-action="В демо-версии печать отключена">Печать</button>
+    </div>
+    <div class="admin-request-message-block"><h3>Сообщение</h3><p class="admin-request-message">Здравствуйте! Интересует контроль погрузки на складе, 2 дока, 8 камер. Хотим пилот на одной неделе. Когда можно обсудить?</p></div>
+    <section class="admin-request-crm" aria-labelledby="crm-title-5">
+      <h3 id="crm-title-5">Ответственный и заметка</h3>
+      <form class="admin-meta-form" data-demo-form>
+        <div class="admin-meta-grid">
+          <div class="admin-field"><label for="manager-5">Ответственный</label><input id="manager-5" name="manager" type="text" value="Анна (менеджер)" placeholder="Имя менеджера"></div>
+          <div class="admin-field admin-field--wide"><label for="note-5">Заметка</label><textarea id="note-5" name="note" rows="3" placeholder="Комментарий по заявке…">Позвонить клиенту и уточнить количество доков.</textarea></div>
+        </div>
+        <div class="admin-form-actions"><button class="admin-btn admin-btn--secondary admin-btn--sm" type="submit">Сохранить заметку</button></div>
+      </form>
+    </section>
+    <details class="admin-copy-details"><summary>Текст заявки для копирования</summary><textarea readonly rows="5">Марина Соколова
++7 (903) 771-02-55 · m.sokolova@logistik-plus.ru</textarea></details>
+    <form class="admin-status-form" data-demo-status>
+      <div class="admin-status-field"><label for="status-5">Статус заявки</label><select name="status" id="status-5"><option value="new">Новая</option><option value="in_progress" selected>В работе</option><option value="closed">Закрыта</option></select></div>
+      <button class="admin-btn admin-btn--primary admin-btn--sm" type="submit">Сохранить статус</button>
+    </form>
+    <details class="admin-status-history"><summary><span>История статусов</span><span class="editor-group-count">1</span></summary><div class="admin-status-history-body"><ul class="admin-status-history-list"><li><span class="admin-history-change"><span class="admin-chip admin-chip--neutral">Новая</span><span aria-hidden="true">—</span><span class="admin-chip admin-chip--in_progress">В работе</span></span><span class="admin-history-meta">14.12.2026, 13:20 · admin</span></li></ul></div></details>
+  </article>
+<article class="admin-request-detail demo-request-detail" data-detail-id="4" hidden>
+    <div class="admin-request-detail-head">
+      <div class="admin-request-detail-labels">
+        <span class="admin-chip admin-chip--neutral">Бриф</span>
+        <span class="admin-chip admin-chip--new" data-status-chip>Новая</span>
+        <time>14.12.2026, 11:03</time>
+      </div>
+      <h2>Алексей Ким</h2>
+      <p class="admin-request-contacts"><a href="tel:+79253108824">+7 (925) 310-88-24</a><span aria-hidden="true">·</span><a href="mailto:kim@agroholding.ru">kim@agroholding.ru</a></p>
+    </div>
+    <div class="admin-request-actions" role="group" aria-label="Быстрые действия">
+      <a class="admin-btn admin-btn--secondary admin-btn--sm" href="tel:+79253108824">Позвонить</a>
+      <a class="admin-btn admin-btn--secondary admin-btn--sm" href="mailto:kim@agroholding.ru">Написать</a>
+      <button class="admin-btn admin-btn--secondary admin-btn--sm" type="button" data-demo-action="В демо-версии копирование отключено">Скопировать</button>
+      <button class="admin-btn admin-btn--secondary admin-btn--sm" type="button" data-demo-action="В демо-версии печать отключена">Печать</button>
+    </div>
+    <ul class="admin-brief-facts" aria-label="Кратко об объекте"><li>Сельское хозяйство</li><li>12 000 м²</li><li>Площадки: Две</li></ul><div class="admin-needs-attention" role="note"><strong>Нужно уточнить</strong><ul class="admin-needs-list"><li>Количество смен</li></ul></div><div class="admin-brief-blocks"><details class="admin-brief-accordion" open><summary><span class="admin-accordion-title">Объект</span><span class="admin-accordion-count">3</span></summary><dl class="admin-brief-answers"><div><dt>Отрасль</dt><dd>Сельское хозяйство</dd></div><div><dt>Площадки</dt><dd>Две</dd></div><div><dt>Площадь, м²</dt><dd>12000</dd></div></dl></details><details class="admin-brief-accordion"><summary><span class="admin-accordion-title">Задачи</span><span class="admin-accordion-count">1</span></summary><dl class="admin-brief-answers"><div><dt>Задачи отрасли</dt><dd>Контроль СИЗ · Контроль проходов</dd></div></dl></details><details class="admin-brief-accordion"><summary><span class="admin-accordion-title">Контакт</span><span class="admin-accordion-count">3</span></summary><dl class="admin-brief-answers"><div><dt>Компания</dt><dd>Агрохолдинг «Поле»</dd></div><div><dt>Должность</dt><dd>Главный инженер</dd></div><div><dt>Способ связи</dt><dd>Телефон</dd></div></dl></details></div>
+    <section class="admin-request-crm" aria-labelledby="crm-title-4">
+      <h3 id="crm-title-4">Ответственный и заметка</h3>
+      <form class="admin-meta-form" data-demo-form>
+        <div class="admin-meta-grid">
+          <div class="admin-field"><label for="manager-4">Ответственный</label><input id="manager-4" name="manager" type="text" value="" placeholder="Имя менеджера"></div>
+          <div class="admin-field admin-field--wide"><label for="note-4">Заметка</label><textarea id="note-4" name="note" rows="3" placeholder="Комментарий по заявке…"></textarea></div>
+        </div>
+        <div class="admin-form-actions"><button class="admin-btn admin-btn--secondary admin-btn--sm" type="submit">Сохранить заметку</button></div>
+      </form>
+    </section>
+    <details class="admin-copy-details"><summary>Текст заявки для копирования</summary><textarea readonly rows="5">Алексей Ким
++7 (925) 310-88-24 · kim@agroholding.ru</textarea></details>
+    <form class="admin-status-form" data-demo-status>
+      <div class="admin-status-field"><label for="status-4">Статус заявки</label><select name="status" id="status-4"><option value="new" selected>Новая</option><option value="in_progress">В работе</option><option value="closed">Закрыта</option></select></div>
+      <button class="admin-btn admin-btn--primary admin-btn--sm" type="submit">Сохранить статус</button>
+    </form>
+    <details class="admin-status-history"><summary><span>История статусов</span><span class="editor-group-count">0</span></summary><div class="admin-status-history-body"><p class="admin-status-history-empty">Статус заявки ещё не менялся.</p></div></details>
+  </article>
+<article class="admin-request-detail demo-request-detail" data-detail-id="3" hidden>
+    <div class="admin-request-detail-head">
+      <div class="admin-request-detail-labels">
+        <span class="admin-chip admin-chip--neutral">Форма контактов</span>
+        <span class="admin-chip admin-chip--new" data-status-chip>Новая</span>
+        <time>13.12.2026, 09:15</time>
+      </div>
+      <h2>Анна Лебедева</h2>
+      <p class="admin-request-contacts"><a href="tel:+79268809707">+7 (926) 880-97-07</a><span aria-hidden="true">·</span><a href="mailto:a.lebedeva@retail-group.ru">a.lebedeva@retail-group.ru</a></p>
+    </div>
+    <div class="admin-request-actions" role="group" aria-label="Быстрые действия">
+      <a class="admin-btn admin-btn--secondary admin-btn--sm" href="tel:+79268809707">Позвонить</a>
+      <a class="admin-btn admin-btn--secondary admin-btn--sm" href="mailto:a.lebedeva@retail-group.ru">Написать</a>
+      <button class="admin-btn admin-btn--secondary admin-btn--sm" type="button" data-demo-action="В демо-версии копирование отключено">Скопировать</button>
+      <button class="admin-btn admin-btn--secondary admin-btn--sm" type="button" data-demo-action="В демо-версии печать отключена">Печать</button>
+    </div>
+    <div class="admin-request-message-block"><h3>Сообщение</h3><p class="admin-request-message">Просим прислать коммерческое предложение на 35 магазинов. Есть вопросы по интеграции с 1С.</p></div>
+    <section class="admin-request-crm" aria-labelledby="crm-title-3">
+      <h3 id="crm-title-3">Ответственный и заметка</h3>
+      <form class="admin-meta-form" data-demo-form>
+        <div class="admin-meta-grid">
+          <div class="admin-field"><label for="manager-3">Ответственный</label><input id="manager-3" name="manager" type="text" value="" placeholder="Имя менеджера"></div>
+          <div class="admin-field admin-field--wide"><label for="note-3">Заметка</label><textarea id="note-3" name="note" rows="3" placeholder="Комментарий по заявке…"></textarea></div>
+        </div>
+        <div class="admin-form-actions"><button class="admin-btn admin-btn--secondary admin-btn--sm" type="submit">Сохранить заметку</button></div>
+      </form>
+    </section>
+    <details class="admin-copy-details"><summary>Текст заявки для копирования</summary><textarea readonly rows="5">Анна Лебедева
++7 (926) 880-97-07 · a.lebedeva@retail-group.ru</textarea></details>
+    <form class="admin-status-form" data-demo-status>
+      <div class="admin-status-field"><label for="status-3">Статус заявки</label><select name="status" id="status-3"><option value="new" selected>Новая</option><option value="in_progress">В работе</option><option value="closed">Закрыта</option></select></div>
+      <button class="admin-btn admin-btn--primary admin-btn--sm" type="submit">Сохранить статус</button>
+    </form>
+    <details class="admin-status-history"><summary><span>История статусов</span><span class="editor-group-count">0</span></summary><div class="admin-status-history-body"><p class="admin-status-history-empty">Статус заявки ещё не менялся.</p></div></details>
+  </article>
+<article class="admin-request-detail demo-request-detail" data-detail-id="2" hidden>
+    <div class="admin-request-detail-head">
+      <div class="admin-request-detail-labels">
+        <span class="admin-chip admin-chip--neutral">Бриф</span>
+        <span class="admin-chip admin-chip--in_progress" data-status-chip>В работе</span>
+        <time>12.12.2026, 11:05</time>
+      </div>
+      <h2>Дмитрий Орлов</h2>
+      <p class="admin-request-contacts"><a href="tel:+79255053311">+7 (925) 505-33-11</a><span aria-hidden="true">·</span><a href="mailto:d.orlov@promtech.ru">d.orlov@promtech.ru</a></p>
+    </div>
+    <div class="admin-request-actions" role="group" aria-label="Быстрые действия">
+      <a class="admin-btn admin-btn--secondary admin-btn--sm" href="tel:+79255053311">Позвонить</a>
+      <a class="admin-btn admin-btn--secondary admin-btn--sm" href="mailto:d.orlov@promtech.ru">Написать</a>
+      <button class="admin-btn admin-btn--secondary admin-btn--sm" type="button" data-demo-action="В демо-версии копирование отключено">Скопировать</button>
+      <button class="admin-btn admin-btn--secondary admin-btn--sm" type="button" data-demo-action="В демо-версии печать отключена">Печать</button>
+    </div>
+    <ul class="admin-brief-facts" aria-label="Кратко об объекте"><li>Машиностроение</li><li>18 000 м²</li><li>Площадки: Две</li><li>400 чел.</li></ul><div class="admin-brief-blocks"><details class="admin-brief-accordion" open><summary><span class="admin-accordion-title">Объект</span><span class="admin-accordion-count">4</span></summary><dl class="admin-brief-answers"><div><dt>Отрасль</dt><dd>Машиностроение</dd></div><div><dt>Площадки</dt><dd>Две</dd></div><div><dt>Площадь, м²</dt><dd>18000</dd></div><div><dt>Сотрудников</dt><dd>400</dd></div></dl></details><details class="admin-brief-accordion"><summary><span class="admin-accordion-title">Контакт</span><span class="admin-accordion-count">3</span></summary><dl class="admin-brief-answers"><div><dt>Компания</dt><dd>ПромТех</dd></div><div><dt>Должность</dt><dd>Главный энергетик</dd></div><div><dt>Способ связи</dt><dd>E-mail</dd></div></dl></details></div>
+    <section class="admin-request-crm" aria-labelledby="crm-title-2">
+      <h3 id="crm-title-2">Ответственный и заметка</h3>
+      <form class="admin-meta-form" data-demo-form>
+        <div class="admin-meta-grid">
+          <div class="admin-field"><label for="manager-2">Ответственный</label><input id="manager-2" name="manager" type="text" value="Илья (инженер)" placeholder="Имя менеджера"></div>
+          <div class="admin-field admin-field--wide"><label for="note-2">Заметка</label><textarea id="note-2" name="note" rows="3" placeholder="Комментарий по заявке…">Отправить расчёт сервера.</textarea></div>
+        </div>
+        <div class="admin-form-actions"><button class="admin-btn admin-btn--secondary admin-btn--sm" type="submit">Сохранить заметку</button></div>
+      </form>
+    </section>
+    <details class="admin-copy-details"><summary>Текст заявки для копирования</summary><textarea readonly rows="5">Дмитрий Орлов
++7 (925) 505-33-11 · d.orlov@promtech.ru</textarea></details>
+    <form class="admin-status-form" data-demo-status>
+      <div class="admin-status-field"><label for="status-2">Статус заявки</label><select name="status" id="status-2"><option value="new">Новая</option><option value="in_progress" selected>В работе</option><option value="closed">Закрыта</option></select></div>
+      <button class="admin-btn admin-btn--primary admin-btn--sm" type="submit">Сохранить статус</button>
+    </form>
+    <details class="admin-status-history"><summary><span>История статусов</span><span class="editor-group-count">1</span></summary><div class="admin-status-history-body"><ul class="admin-status-history-list"><li><span class="admin-history-change"><span class="admin-chip admin-chip--neutral">Новая</span><span aria-hidden="true">—</span><span class="admin-chip admin-chip--in_progress">В работе</span></span><span class="admin-history-meta">12.12.2026, 12:10 · admin</span></li></ul></div></details>
+  </article>
+<article class="admin-request-detail demo-request-detail" data-detail-id="1" hidden>
+    <div class="admin-request-detail-head">
+      <div class="admin-request-detail-labels">
+        <span class="admin-chip admin-chip--neutral">Форма контактов</span>
+        <span class="admin-chip admin-chip--closed" data-status-chip>Закрыта</span>
+        <time>10.12.2026, 14:28</time>
+      </div>
+      <h2>Ольга Петрова</h2>
+      <p class="admin-request-contacts"><a href="tel:+79856401972">+7 (985) 640-19-72</a><span aria-hidden="true">·</span><a href="mailto:o.petrova@retail-group.ru">o.petrova@retail-group.ru</a></p>
+    </div>
+    <div class="admin-request-actions" role="group" aria-label="Быстрые действия">
+      <a class="admin-btn admin-btn--secondary admin-btn--sm" href="tel:+79856401972">Позвонить</a>
+      <a class="admin-btn admin-btn--secondary admin-btn--sm" href="mailto:o.petrova@retail-group.ru">Написать</a>
+      <button class="admin-btn admin-btn--secondary admin-btn--sm" type="button" data-demo-action="В демо-версии копирование отключено">Скопировать</button>
+      <button class="admin-btn admin-btn--secondary admin-btn--sm" type="button" data-demo-action="В демо-версии печать отключена">Печать</button>
+    </div>
+    <div class="admin-request-message-block"><h3>Сообщение</h3><p class="admin-request-message">Спасибо за расчёт, вернёмся к проекту в следующем квартале.</p></div>
+    <section class="admin-request-crm" aria-labelledby="crm-title-1">
+      <h3 id="crm-title-1">Ответственный и заметка</h3>
+      <form class="admin-meta-form" data-demo-form>
+        <div class="admin-meta-grid">
+          <div class="admin-field"><label for="manager-1">Ответственный</label><input id="manager-1" name="manager" type="text" value="Анна (менеджер)" placeholder="Имя менеджера"></div>
+          <div class="admin-field admin-field--wide"><label for="note-1">Заметка</label><textarea id="note-1" name="note" rows="3" placeholder="Комментарий по заявке…">КП отправлено, вернутся в следующем квартале.</textarea></div>
+        </div>
+        <div class="admin-form-actions"><button class="admin-btn admin-btn--secondary admin-btn--sm" type="submit">Сохранить заметку</button></div>
+      </form>
+    </section>
+    <details class="admin-copy-details"><summary>Текст заявки для копирования</summary><textarea readonly rows="5">Ольга Петрова
++7 (985) 640-19-72 · o.petrova@retail-group.ru</textarea></details>
+    <form class="admin-status-form" data-demo-status>
+      <div class="admin-status-field"><label for="status-1">Статус заявки</label><select name="status" id="status-1"><option value="new">Новая</option><option value="in_progress">В работе</option><option value="closed" selected>Закрыта</option></select></div>
+      <button class="admin-btn admin-btn--primary admin-btn--sm" type="submit">Сохранить статус</button>
+    </form>
+    <details class="admin-status-history"><summary><span>История статусов</span><span class="editor-group-count">2</span></summary><div class="admin-status-history-body"><ul class="admin-status-history-list"><li><span class="admin-history-change"><span class="admin-chip admin-chip--neutral">Новая</span><span aria-hidden="true">—</span><span class="admin-chip admin-chip--in_progress">В работе</span></span><span class="admin-history-meta">10.12.2026, 15:00 · admin</span></li><li><span class="admin-history-change"><span class="admin-chip admin-chip--neutral">В работе</span><span aria-hidden="true">—</span><span class="admin-chip admin-chip--closed">Закрыта</span></span><span class="admin-history-meta">11.12.2026, 10:20 · admin</span></li></ul></div></details>
+  </article>
+    </section>
+  </div></div>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="admin.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>

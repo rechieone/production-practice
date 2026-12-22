@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Как работает ИИ-видеоаналитика и расчёт сервера — Видеоконтроль.ИИ</title>
+  <meta name="description" content="Техническая архитектура Видеоконтроль.ИИ: подключение к вашим IP-камерам по RTSP, локальный сервер с видеокартой NVIDIA, защита данных и калькулятор подбора оборудования.">
+  <link rel="canonical" href="kak-eto-rabotaet.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Видеоконтроль.ИИ">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Как работает ИИ-видеоаналитика и расчёт сервера — Видеоконтроль.ИИ">
+  <meta property="og:description" content="Техническая архитектура Видеоконтроль.ИИ: подключение к вашим IP-камерам по RTSP, локальный сервер с видеокартой NVIDIA, защита данных и калькулятор подбора оборудования.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&amp;family=Onest:wght@600..700&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="w">
+      <div class="top-left">
+        <div class="city-pick">
+          <span>Ваш город:</span>
+          <button class="city-btn" id="cityBtn" type="button" aria-controls="cityDrop" aria-expanded="false"><span class="sr-only">Выбрать город: </span><span id="cityLabel">Москва</span><span class="city-caret" aria-hidden="true">▾</span></button>
+          <div class="city-drop" id="cityDrop">
+            <button type="button" class="act" data-city="Москва">Москва</button>
+            <button type="button" data-city="Санкт-Петербург">Санкт-Петербург</button>
+            <button type="button" data-city="Уфа">Уфа</button>
+            <button type="button" data-city="Екатеринбург">Екатеринбург</button>
+            <button type="button" data-city="Казань">Казань</button>
+            <button type="button" data-city="Новосибирск">Новосибирск</button>
+            <button type="button" data-city="Оренбург">Оренбург</button>
+            <button type="button" data-city="Челябинск">Челябинск</button>
+            <button type="button" data-city="Самара">Самара</button>
+            <button type="button" data-city="Ростов-на-Дону">Ростов-на-Дону</button>
+            <button type="button" data-city="Краснодар">Краснодар</button>
+            <button type="button" data-city="Нижний Новгород">Нижний Новгород</button>
+            <button type="button" data-city="Воронеж">Воронеж</button>
+            <button type="button" data-city="Пермь">Пермь</button>
+          </div>
+        </div>
+      </div>
+      <div class="top-right">
+        <a class="top-link" href="mailto:info@videocontrol-ai.ru">info@videocontrol-ai.ru</a>
+        <a class="top-link" href="tel:+78005553535">+7 (800) 555-35-35</a>
+      </div>
+    </div>
+  </div>
+
+<header class="top">
+  <div class="main-head">
+    <div class="w">
+      <a class="logo-link" href="index.html"><span class="site-brand"><img src="img/logo-camera-scan.svg" alt="" width="40" height="44"><span>Видеоконтроль<span class="site-brand-accent">.ИИ</span></span></span></a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav">☰ Меню</button>
+      <nav id="nav">
+        <a href="kak-eto-rabotaet.html" aria-current="page">Как это работает</a>
+        <a href="sklady.html">Отрасли</a>
+        <a href="vozmozhnosti.html">Возможности</a>
+        <a href="stati.html">Статьи</a>
+        <a href="o-kompanii.html">О компании</a>
+        <a href="kontakty.html">Контакты</a>
+        <a class="btn" href="brief.html">Обсудить задачу</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="w">
+      <span class="eyebrow">Архитектура и безопасность данных</span>
+      <h1>Как устроена система ИИ‑видеоаналитики</h1>
+      <p class="lead">Система разворачивается внутри закрытой сети вашего предприятия: видеопотоки не передаются в интернет, а все события и стоп-кадры отображаются в фирменном приложении «Видеоконтроль.ИИ».</p>
+    </div>
+  </section>
+
+  <section class="sec light">
+    <div class="w">
+      <span class="eyebrow">Архитектура контура</span>
+      <h2>Три шага от видеопотока до реакции на объекте</h2>
+
+      <div class="pipeline-grid" data-flow>
+        <div class="pipe-steps">
+          <button class="pipe-btn node" type="button" aria-pressed="true">
+            <span class="pipe-num">01</span>
+            <div>
+              <h3>Ваши IP-камеры (RTSP)</h3>
+              <p>Подключение к текущим камерам по локальной сети предприятия</p>
+            </div>
+          </button>
+
+          <button class="pipe-btn node" type="button" aria-pressed="false">
+            <span class="pipe-num">02</span>
+            <div>
+              <h3>Локальный GPU-сервер</h3>
+              <p>Анализ видеопотока нейросетью внутри вашей серверной</p>
+            </div>
+          </button>
+
+          <button class="pipe-btn node" type="button" aria-pressed="false">
+            <span class="pipe-num">03</span>
+            <div>
+              <h3>Приложение «Видеоконтроль.ИИ»</h3>
+              <p>Мгновенное уведомление со стоп-кадром и выгрузка в 1С / Excel</p>
+            </div>
+          </button>
+        </div>
+
+        <div class="pipe-detail">
+          <span class="badge-blue">Как это устроено внутри</span>
+          <h3>Детали выбранного этапа</h3>
+          <p class="fdesc" style="font-size:15.5px;line-height:1.68;color:var(--text-main);margin:0"></p>
+
+          <div class="pipe-sec-note">
+            <strong style="color:var(--text-main)">Закрытый контур безопасности:</strong> видео не уходит в облако, а архив стоп-кадров за весь год (при 100 событиях в день) занимает около <strong>13 ГБ</strong>.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="w">
+      <div class="app-showcase">
+        <div class="app-bar">
+          <div class="u-app-toolbar-group">
+            <b>Видеоконтроль.ИИ • Рабочее место оператора</b>
+            <span class="app-badge">Локальный сервер: ONLINE</span>
+          </div>
+          <span class="app-badge">Демонстрация работы приложения</span>
+        </div>
+
+        <div class="app-layout">
+          <div class="app-nav">
+            <button class="app-tab act" type="button" data-apptab="live">📹 Живой просмотр</button>
+            <button class="app-tab" type="button" data-apptab="alerts">🔔 Лента нарушений (3)</button>
+            <button class="app-tab" type="button" data-apptab="archive">🗂 Архив стоп-кадров</button>
+            <button class="app-tab" type="button" data-apptab="stats">📊 Сводка за смену</button>
+          </div>
+
+          <div class="app-center" id="appCenter">
+            <div class="app-cam-head">
+              <b id="appCamName" class="u-app-camera-name">CAM-01 • Склад (Зона погрузки)</b>
+              <button class="chip u-app-toggle" id="appAiToggle" type="button" aria-pressed="true">ИИ-детекция: ВКЛ</button>
+            </div>
+            <div class="app-screen" id="appScreen"></div>
+            <div class="app-toast" id="appToast"></div>
+          </div>
+
+          <div class="app-devices">
+            <b class="u-app-device-heading">Список устройств</b>
+            <input class="app-search" id="appSearch" type="text" placeholder="Поиск камеры...">
+            <div id="appCamList"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec alt light" id="calc">
+    <div class="w" data-calc>
+      <span class="eyebrow">Калькулятор оборудования</span>
+      <h2>Предварительный расчёт сервера под количество камер</h2>
+      <p class="lead">Выберите режим нагрузки нейросети и передвиньте ползунок числа камер, чтобы увидеть рекомендуемую конфигурацию сервера:</p>
+
+      <div class="seg">
+        <button class="chip" type="button" aria-pressed="true">Базовая нагрузка (СИЗ, зоны, КПП)</button>
+        <button class="chip" type="button" aria-pressed="false">Высокая нагрузка (дефекты на конвейере)</button>
+      </div>
+
+      <div class="grid-12 u-items-center">
+        <div class="col-6">
+          <div class="grid-card">
+            <label for="camRange" style="font-weight:700;display:block;margin-bottom:8px">Количество IP-камер на объекте:</label>
+            <div class="big" style="font-family:var(--font-head);font-size:44px;font-weight:700;color:var(--blue);margin-bottom:10px">12</div>
+            <input id="camRange" type="range" min="1" max="50" value="12" style="width:100%;accent-color:var(--blue);height:32px">
+            <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--text-muted);margin-top:6px">
+              <span>1 камера</span>
+              <span>25 камер</span>
+              <span>50+ камер</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6">
+          <div class="grid-card tint res">
+            <span class="badge-blue">Рекомендуемая спецификация сервера</span>
+            <dl style="display:grid;grid-template-columns:130px 1fr;gap:10px 16px;margin:10px 0 0"></dl>
+          </div>
+        </div>
+      </div>
+
+      <div class="u-mt-28">
+        <a class="btn" href="brief.html">Получить точный расчёт под ваши камеры</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-cols">
+      <div>
+        <a class="foot-logo" href="index.html"><span class="site-brand"><img src="img/logo-camera-scan.svg" alt="" width="40" height="44"><span>Видеоконтроль<span class="site-brand-accent">.ИИ</span></span></span></a>
+        <p class="foot-desc">Интеллектуальная система видеоаналитики и собственное приложение мониторинга для предприятий России и СНГ.</p>
+      </div>
+      <div>
+        <h4>Отрасли</h4>
+        <ul>
+          <li><a href="sklady.html">Склады и логистика</a></li>
+          <li><a href="proizvodstvo.html">Производство и цеха</a></li>
+          <li><a href="magaziny.html">Розничные магазины</a></li>
+          <li><a href="selskoe-khozyajstvo.html">Сельское хозяйство</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Платформа</h4>
+        <ul>
+          <li><a href="vozmozhnosti.html">Возможности системы</a></li>
+          <li><a href="kak-eto-rabotaet.html">Как это работает</a></li>
+          <li><a href="stati.html">Статьи и исследования</a></li>
+          <li><a href="o-kompanii.html">О компании</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Связаться с нами</h4>
+        <a class="foot-contact-link" href="tel:+78005553535">+7 (800) 555-35-35</a>
+        <a class="foot-contact-link" href="mailto:info@videocontrol-ai.ru">info@videocontrol-ai.ru</a>
+        <ul class="u-mt-16">
+          <li><a href="kontakty.html">Офисы и карта проезда</a></li>
+          <li><a href="vozmozhnosti.html">Посмотреть возможности</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">
+      <div class="foot-legal">
+        <span>© 2026 Видеоконтроль.ИИ. Все права защищены.</span>
+        <a href="politika.html">Политика обработки персональных данных</a>
+      </div>
+      <div class="foot-credits">
+        <span>Сайт разработан: [название]</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>

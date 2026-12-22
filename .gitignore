@@ -1,0 +1,16 @@
+# Локальная конфигурация с данными базы данных
+admin/config.php
+.env
+
+# Резервные копии и архивы
+*.zip
+*.rar
+*.7z
+
+# Служебные файлы ОС и редакторов
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/

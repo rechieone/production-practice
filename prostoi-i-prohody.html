@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Контроль простоев и свободных проходов</title>
+  <meta name="description" content="Подготовили пример наблюдения за складским проездом. Он помогает согласовать, где нужно контролировать свободный проход и какие события стоит передавать ответственному.">
+  <link rel="canonical" href="prostoi-i-prohody.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Видеоконтроль.ИИ">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Контроль простоев и свободных проходов">
+  <meta property="og:description" content="Подготовили пример наблюдения за складским проездом. Он помогает согласовать, где нужно контролировать свободный проход и какие события стоит передавать ответственному.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&amp;family=Onest:wght@600..700&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="w">
+      <div class="top-left">
+        <div class="city-pick">
+          <span>Ваш город:</span>
+          <button class="city-btn" id="cityBtn" type="button" aria-controls="cityDrop" aria-expanded="false"><span class="sr-only">Выбрать город: </span><span id="cityLabel">Москва</span><span class="city-caret" aria-hidden="true">▾</span></button>
+          <div class="city-drop" id="cityDrop">
+            <button type="button" class="act" data-city="Москва">Москва</button>
+            <button type="button" data-city="Санкт-Петербург">Санкт-Петербург</button>
+            <button type="button" data-city="Уфа">Уфа</button>
+            <button type="button" data-city="Екатеринбург">Екатеринбург</button>
+            <button type="button" data-city="Казань">Казань</button>
+            <button type="button" data-city="Новосибирск">Новосибирск</button>
+            <button type="button" data-city="Оренбург">Оренбург</button>
+            <button type="button" data-city="Челябинск">Челябинск</button>
+            <button type="button" data-city="Самара">Самара</button>
+            <button type="button" data-city="Ростов-на-Дону">Ростов-на-Дону</button>
+            <button type="button" data-city="Краснодар">Краснодар</button>
+            <button type="button" data-city="Нижний Новгород">Нижний Новгород</button>
+            <button type="button" data-city="Воронеж">Воронеж</button>
+            <button type="button" data-city="Пермь">Пермь</button>
+          </div>
+        </div>
+      </div>
+      <div class="top-right">
+        <a class="top-link" href="mailto:info@videocontrol-ai.ru">info@videocontrol-ai.ru</a>
+        <a class="top-link" href="tel:+78005553535">+7 (800) 555-35-35</a>
+      </div>
+    </div>
+  </div>
+
+<header class="top">
+  <div class="main-head">
+    <div class="w">
+      <a class="logo-link" href="index.html"><span class="site-brand"><img src="img/logo-camera-scan.svg" alt="" width="40" height="44"><span>Видеоконтроль<span class="site-brand-accent">.ИИ</span></span></span></a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav">☰ Меню</button>
+      <nav id="nav">
+        <a href="kak-eto-rabotaet.html">Как это работает</a>
+        <a href="sklady.html">Отрасли</a>
+        <a href="vozmozhnosti.html" aria-current="page">Возможности</a>
+        <a href="stati.html">Статьи</a>
+        <a href="o-kompanii.html">О компании</a>
+        <a href="kontakty.html">Контакты</a>
+        <a class="btn" href="brief.html">Обсудить задачу</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <article class="scenario-detail">
+    <section class="page-head">
+      <div class="w">
+        <a class="article-back" href="vozmozhnosti.html#prostoi-i-prohody">Ко всем возможностям</a>
+        <div class="grid-12 article-intro">
+          <div class="col-7">
+            <span class="eyebrow">Производство и склады • Безопасность</span>
+            <h1>Контроль простоев и свободных проходов</h1>
+            <p class="lead">Подготовили пример наблюдения за складским проездом. Он помогает согласовать, где нужно контролировать свободный проход и какие события стоит передавать ответственному.</p>
+          </div>
+          <div class="col-5">
+            <div class="scenario-media">
+              <!-- PLACEHOLDER: заменить на реальное видео -->
+              <video preload="metadata" src="video/pallety.mp4" poster="video/pallety-poster.jpg" controls muted playsinline aria-label="Демонстрационный ролик складского проезда с паллетами"></video>
+              <div class="scenario-caption">Демонстрационный ролик</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="sec light">
+      <div class="w article-reading">
+        <section class="scenario-chapter">
+          <h2>Задача</h2>
+          <p>Своевременно замечать груз, оставленный в обозначенном проходе. Отдельная задача производства — фиксировать остановки видимой операции по записи с камеры, если ракурс позволяет отличить рабочий цикл от паузы.</p>
+        </section>
+        <section class="scenario-chapter">
+          <h2>Что сделали в демо</h2>
+          <p>Показали паллеты и технику в складском проезде. С такого ракурса видно положение груза относительно прохода. На пилоте для каждой зоны задают правило: краткий проезд погрузчика и груз, оставленный на пути, должны учитываться по-разному. Остановки оборудования проверяют на отдельной записи линии.</p>
+        </section>
+        <section class="scenario-chapter">
+          <h2>Что получает оператор</h2>
+          <p>Пример события: «Проход А · Груз остаётся в контрольной зоне». В журнал попадают зона, время и кадр. После освобождения прохода можно зафиксировать время устранения. По оборудованию сравнивают длительность остановок с обычным графиком, учитывая плановые паузы и переналадку.</p>
+        </section>
+        <section class="scenario-chapter">
+          <h2>Что проверяем на пилоте</h2>
+          <p>Сверяем события с результатами обходов и данными по работе линии. Проверяем, отсеивает ли порог штатные операции и остаётся ли проход виден при движении погрузчиков. Контроль эвакуационных путей используется вместе с действующими процедурами пожарной безопасности.</p>
+        </section>
+        <a class="btn" href="brief.html">Обсудить задачу</a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-cols">
+      <div>
+        <a class="foot-logo" href="index.html"><span class="site-brand"><img src="img/logo-camera-scan.svg" alt="" width="40" height="44"><span>Видеоконтроль<span class="site-brand-accent">.ИИ</span></span></span></a>
+        <p class="foot-desc">Интеллектуальная система видеоаналитики и собственное приложение мониторинга для предприятий России и СНГ.</p>
+      </div>
+      <div>
+        <h4>Отрасли</h4>
+        <ul>
+          <li><a href="sklady.html">Склады и логистика</a></li>
+          <li><a href="proizvodstvo.html">Производство и цеха</a></li>
+          <li><a href="magaziny.html">Розничные магазины</a></li>
+          <li><a href="selskoe-khozyajstvo.html">Сельское хозяйство</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Платформа</h4>
+        <ul>
+          <li><a href="vozmozhnosti.html">Возможности системы</a></li>
+          <li><a href="kak-eto-rabotaet.html">Как это работает</a></li>
+          <li><a href="stati.html">Статьи и исследования</a></li>
+          <li><a href="o-kompanii.html">О компании</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Связаться с нами</h4>
+        <a class="foot-contact-link" href="tel:+78005553535">+7 (800) 555-35-35</a>
+        <a class="foot-contact-link" href="mailto:info@videocontrol-ai.ru">info@videocontrol-ai.ru</a>
+        <ul class="u-mt-16">
+          <li><a href="kontakty.html">Офисы и карта проезда</a></li>
+          <li><a href="vozmozhnosti.html">Посмотреть возможности</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">
+      <div class="foot-legal">
+        <span>© 2026 Видеоконтроль.ИИ. Все права защищены.</span>
+        <a href="politika.html">Политика обработки персональных данных</a>
+      </div>
+      <div class="foot-credits">
+        <span>Сайт разработан: [название]</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>

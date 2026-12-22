@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Возможности ИИ-видеоаналитики — сценарии контроля для складов и производства</title>
+  <meta name="description" content="Подробный каталог возможностей системы Видеоконтроль.ИИ: контроль СИЗ, опасных зон, брака на конвейере, КПП и простоев оборудования. Примеры Было и Стало.">
+  <link rel="canonical" href="vozmozhnosti.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Видеоконтроль.ИИ">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Возможности ИИ-видеоаналитики — сценарии контроля для складов и производства">
+  <meta property="og:description" content="Подробный каталог возможностей системы Видеоконтроль.ИИ: контроль СИЗ, опасных зон, брака на конвейере, КПП и простоев оборудования. Примеры Было и Стало.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&amp;family=Onest:wght@600..700&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="w">
+      <div class="top-left">
+        <div class="city-pick">
+          <span>Ваш город:</span>
+          <button class="city-btn" id="cityBtn" type="button" aria-controls="cityDrop" aria-expanded="false"><span class="sr-only">Выбрать город: </span><span id="cityLabel">Москва</span><span class="city-caret" aria-hidden="true">▾</span></button>
+          <div class="city-drop" id="cityDrop">
+            <button type="button" class="act" data-city="Москва">Москва</button>
+            <button type="button" data-city="Санкт-Петербург">Санкт-Петербург</button>
+            <button type="button" data-city="Уфа">Уфа</button>
+            <button type="button" data-city="Екатеринбург">Екатеринбург</button>
+            <button type="button" data-city="Казань">Казань</button>
+            <button type="button" data-city="Новосибирск">Новосибирск</button>
+            <button type="button" data-city="Оренбург">Оренбург</button>
+            <button type="button" data-city="Челябинск">Челябинск</button>
+            <button type="button" data-city="Самара">Самара</button>
+            <button type="button" data-city="Ростов-на-Дону">Ростов-на-Дону</button>
+            <button type="button" data-city="Краснодар">Краснодар</button>
+            <button type="button" data-city="Нижний Новгород">Нижний Новгород</button>
+            <button type="button" data-city="Воронеж">Воронеж</button>
+            <button type="button" data-city="Пермь">Пермь</button>
+          </div>
+        </div>
+      </div>
+      <div class="top-right">
+        <a class="top-link" href="mailto:info@videocontrol-ai.ru">info@videocontrol-ai.ru</a>
+        <a class="top-link" href="tel:+78005553535">+7 (800) 555-35-35</a>
+      </div>
+    </div>
+  </div>
+
+<header class="top">
+  <div class="main-head">
+    <div class="w">
+      <a class="logo-link" href="index.html"><span class="site-brand"><img src="img/logo-camera-scan.svg" alt="" width="40" height="44"><span>Видеоконтроль<span class="site-brand-accent">.ИИ</span></span></span></a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav">☰ Меню</button>
+      <nav id="nav">
+        <a href="kak-eto-rabotaet.html">Как это работает</a>
+        <a href="sklady.html">Отрасли</a>
+        <a href="vozmozhnosti.html" aria-current="page">Возможности</a>
+        <a href="stati.html">Статьи</a>
+        <a href="o-kompanii.html">О компании</a>
+        <a href="kontakty.html">Контакты</a>
+        <a class="btn" href="brief.html">Обсудить задачу</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+    <section class="page-head">
+    <div class="w">
+      <span class="eyebrow">Функционал платформы</span>
+      <h1>Возможности ИИ‑видеоаналитики</h1>
+      <p class="lead">Каждый модуль нейросети решает конкретную задачу: от охраны труда и контроля качества на линии до учёта транспорта и простоев оборудования.</p>
+
+      <div class="seg" data-filter>
+        <button class="chip" type="button" data-f="all" aria-pressed="true">Все возможности (4)</button>
+        <button class="chip" type="button" data-f="sklad" aria-pressed="false">Склад и логистика</button>
+        <button class="chip" type="button" data-f="proiz" aria-pressed="false">Производство и цеха</button>
+        <button class="chip" type="button" data-f="safe" aria-pressed="false">Охрана труда и безопасность</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec light">
+    <div class="w">
+      <article id="kontrol-siz" class="grid-card u-mb-32" data-tags="sklad safe">
+        <div class="grid-12 u-items-center">
+          <div class="col-5">
+            <div class="scenario-media">
+              <!-- PLACEHOLDER: заменить на реальное видео -->
+              <video preload="metadata" src="video/siz.mp4" poster="img/sclad.jpg" autoplay loop controls muted playsinline aria-label="Демонстрация контроля средств индивидуальной защиты"></video>
+              <div class="scenario-caption">Модуль: Охрана труда и СИЗ • Точность до 99.4%</div>
+            </div>
+          </div>
+          <div class="col-7">
+            <span class="badge-blue">Склад и производство • Охрана труда</span>
+            <h2>1. Контроль касок, жилетов и сближения с погрузчиками</h2>
+            <p><strong>Как работает нейросеть:</strong> система в реальном времени проверяет наличие защитной каски, сигнального жилета и спецодежды у каждого сотрудника в рабочей зоне, а также отслеживает дистанцию между пешеходами и движущейся складской техникой.</p>
+            <p><strong>Что происходит при нарушении:</strong> за доли секунды формируется стоп-кадр с выделенной алой рамкой, отправляется тревожное уведомление ответственному инженеру по охране труда в приложение «Видеоконтроль.ИИ» и фиксируется запись в журнале смен.</p>
+            <div class="ba">
+              <div class="b">Было: 12–15 нарушений СИЗ за смену и риск наезда техники</div>
+              <div class="a">Стало: 0 неконтролируемых нарушений и снижение травматизма</div>
+            </div>
+            <a class="btn scenario-more" href="kontrol-siz.html" aria-label="Подробнее: Контроль касок и жилетов на складе">Подробнее</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="kontrol-kachestva" class="grid-card u-mb-32" data-tags="proiz safe">
+        <div class="grid-12 u-items-center">
+          <div class="col-5">
+            <div class="scenario-media">
+              <!-- PLACEHOLDER: заменить на реальное видео -->
+              <video preload="metadata" src="video/2-konveyer.mp4" poster="video/2-konveyer.jpg" autoplay loop controls muted playsinline aria-label="Демонстрация видеоконтроля конвейера"></video>
+              <div class="scenario-caption">Модуль: Производственный контроль • 24/7</div>
+            </div>
+          </div>
+          <div class="col-7">
+            <span class="badge-blue">Производство и конвейер</span>
+            <h2>2. Выявление дефектов на линии, контроль размеров и опасных зон</h2>
+            <p><strong>Как работает нейросеть:</strong> камеры над конвейером и у станков контролируют геометрию изделий, целостность упаковки, наличие маркировки, а также пересечение красных линий безопасности у работающих прессов и манипуляторов.</p>
+            <p><strong>Что происходит при нарушении:</strong> при появлении брака или входе человека в опасную зону оператор линии и начальник смены мгновенно получают сигнал в приложении, что позволяет остановить партию до отгрузки клиенту.</p>
+            <div class="ba">
+              <div class="b">Было: брак обнаруживался при приёмке клиентом и вёл к штрафам</div>
+              <div class="a">Стало: отбраковка прямо на конвейере за 0.5 секунды</div>
+            </div>
+            <a class="btn scenario-more" href="kontrol-kachestva.html" aria-label="Подробнее: Выявление дефектов на конвейере">Подробнее</a>
+          </div>
+        </div>
+      </article>
+      <article id="prostoi-i-prohody" class="grid-card u-mb-32" data-tags="sklad proiz safe">
+        <div class="grid-12 u-items-center">
+          <div class="col-5">
+            <div class="scenario-media">
+              <!-- PLACEHOLDER: заменить на реальное видео -->
+              <video preload="metadata" src="video/pallety.mp4" poster="video/pallety-poster.jpg" autoplay loop controls muted playsinline aria-label="Демонстрационный ролик складского проезда с паллетами"></video>
+              <div class="scenario-caption">Складской проезд • Демонстрационный ролик</div>
+            </div>
+          </div>
+          <div class="col-7">
+            <span class="badge-blue">Производство и склады • Безопасность</span>
+            <h2>3. Контроль простоев оборудования и пожарной безопасности</h2>
+            <p><strong>Как работает нейросеть:</strong> по видеопотоку система может отслеживать остановки видимых операций на линии и контролировать, свободны ли обозначенные проходы и эвакуационные выходы.</p>
+            <p><strong>Что происходит при событии:</strong> если операция остановилась дольше заданного порога или в контролируемой зоне появилось препятствие, ответственный сотрудник получает уведомление со временем и кадром.</p>
+            <div class="ba">
+              <div class="b">Было: остановки и загромождённые проходы замечали при обходе</div>
+              <div class="a">Стало: события видны в журнале, ответственные получают уведомления</div>
+            </div>
+            <a class="btn scenario-more" href="prostoi-i-prohody.html" aria-label="Подробнее: Контроль простоев и свободных проходов">Подробнее</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="kpp-i-pogruzka" class="grid-card" data-tags="sklad" style="margin-bottom:16px">
+        <div class="grid-12 u-items-center">
+          <div class="col-5">
+            <div class="scenario-media">
+              <!-- PLACEHOLDER: заменить на реальное видео -->
+              <video preload="metadata" src="video/vorota.mp4" poster="video/vorota-poster.jpg" autoplay loop controls muted playsinline aria-label="Демонстрация видеоконтроля фуры у погрузочной рампы"></video>
+              <div class="scenario-caption">Модуль: Логистика и КПП • Интеграция 1С / WMS</div>
+            </div>
+          </div>
+          <div class="col-7">
+            <span class="badge-blue">Складская логистика • КПП и рампы</span>
+            <h2>4. Распознавание госномеров на КПП, контроль погрузки и подсчёт паллет</h2>
+            <p><strong>Как работает нейросеть:</strong> камера на въезде считывает номер автомобиля и проверяет закрытие бортов, а камеры над воротами отгрузки считают количество погруженных паллет, фиксируют время простоя фуры и проверяют целостность упаковки.</p>
+            <p><strong>Что происходит при нарушении:</strong> расхождение в количестве паллет или попытка выезда с незакрытым бортом мгновенно блокирует закрытие рейса и вызывает старшего смены.</p>
+            <div class="ba">
+              <div class="b">Было: ручной пересчёт, споры с перевозчиками и очереди на рампах</div>
+              <div class="a">Стало: автоматический фото-протокол каждой машины в 1С и приложении</div>
+            </div>
+            <a class="btn scenario-more" href="kpp-i-pogruzka.html" aria-label="Подробнее: Распознавание номеров и контроль погрузки">Подробнее</a>
+          </div>
+        </div>
+      </article>
+
+      <p id="empty" hidden style="text-align:center;color:var(--text-muted);padding:24px 0">По выбранному фильтру сценариев не найдено.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-cols">
+      <div>
+        <a class="foot-logo" href="index.html"><span class="site-brand"><img src="img/logo-camera-scan.svg" alt="" width="40" height="44"><span>Видеоконтроль<span class="site-brand-accent">.ИИ</span></span></span></a>
+        <p class="foot-desc">Интеллектуальная система видеоаналитики и собственное приложение мониторинга для предприятий России и СНГ.</p>
+      </div>
+      <div>
+        <h4>Отрасли</h4>
+        <ul>
+          <li><a href="sklady.html">Склады и логистика</a></li>
+          <li><a href="proizvodstvo.html">Производство и цеха</a></li>
+          <li><a href="magaziny.html">Розничные магазины</a></li>
+          <li><a href="selskoe-khozyajstvo.html">Сельское хозяйство</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Платформа</h4>
+        <ul>
+          <li><a href="vozmozhnosti.html">Возможности системы</a></li>
+          <li><a href="kak-eto-rabotaet.html">Как это работает</a></li>
+          <li><a href="stati.html">Статьи и исследования</a></li>
+          <li><a href="o-kompanii.html">О компании</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Связаться с нами</h4>
+        <a class="foot-contact-link" href="tel:+78005553535">+7 (800) 555-35-35</a>
+        <a class="foot-contact-link" href="mailto:info@videocontrol-ai.ru">info@videocontrol-ai.ru</a>
+        <ul class="u-mt-16">
+          <li><a href="kontakty.html">Офисы и карта проезда</a></li>
+          <li><a href="vozmozhnosti.html">Посмотреть возможности</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">
+      <div class="foot-legal">
+        <span>© 2026 Видеоконтроль.ИИ. Все права защищены.</span>
+        <a href="politika.html">Политика обработки персональных данных</a>
+      </div>
+      <div class="foot-credits">
+        <span>Сайт разработан: [название]</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>

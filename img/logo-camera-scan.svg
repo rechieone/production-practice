@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 56" width="50" height="56">
+  <style>
+    .scan { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .scan { animation: scan 2.4s ease-in-out; }
+    }
+    @keyframes scan {
+      0% { opacity: 0; transform: translateY(-16px); }
+      15%, 85% { opacity: 1; }
+      100% { opacity: 0; transform: translateY(16px); }
+    }
+  </style>
+  <path d="M3 18V8h10m24 0h10v10M3 38v10h10m24 0h10V38"
+        fill="none" stroke="#76b6cb" stroke-width="1.25"/>
+  <path d="M12 19h26v11H16zm21 0v11m-12 0v8h-9v-4"
+        fill="none" stroke="#a4dce8" stroke-width="1.75" stroke-linejoin="round"/>
+  <g class="scan" stroke="#81edff">
+    <path d="M5 28h40" stroke-width="5" opacity=".16"/>
+    <path d="M5 28h40" stroke-width="1.5"/>
+  </g>
+</svg>

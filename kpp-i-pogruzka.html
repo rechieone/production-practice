@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Распознавание номеров и контроль погрузки</title>
+  <meta name="description" content="Подготовили демонстрацию видеоконтроля фуры у рампы. Сценарий связывает записи о въезде и погрузке, чтобы оператор мог восстановить ход рейса по кадрам.">
+  <link rel="canonical" href="kpp-i-pogruzka.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Видеоконтроль.ИИ">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Распознавание номеров и контроль погрузки">
+  <meta property="og:description" content="Подготовили демонстрацию видеоконтроля фуры у рампы. Сценарий связывает записи о въезде и погрузке, чтобы оператор мог восстановить ход рейса по кадрам.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&amp;family=Onest:wght@600..700&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="w">
+      <div class="top-left">
+        <div class="city-pick">
+          <span>Ваш город:</span>
+          <button class="city-btn" id="cityBtn" type="button" aria-controls="cityDrop" aria-expanded="false"><span class="sr-only">Выбрать город: </span><span id="cityLabel">Москва</span><span class="city-caret" aria-hidden="true">▾</span></button>
+          <div class="city-drop" id="cityDrop">
+            <button type="button" class="act" data-city="Москва">Москва</button>
+            <button type="button" data-city="Санкт-Петербург">Санкт-Петербург</button>
+            <button type="button" data-city="Уфа">Уфа</button>
+            <button type="button" data-city="Екатеринбург">Екатеринбург</button>
+            <button type="button" data-city="Казань">Казань</button>
+            <button type="button" data-city="Новосибирск">Новосибирск</button>
+            <button type="button" data-city="Оренбург">Оренбург</button>
+            <button type="button" data-city="Челябинск">Челябинск</button>
+            <button type="button" data-city="Самара">Самара</button>
+            <button type="button" data-city="Ростов-на-Дону">Ростов-на-Дону</button>
+            <button type="button" data-city="Краснодар">Краснодар</button>
+            <button type="button" data-city="Нижний Новгород">Нижний Новгород</button>
+            <button type="button" data-city="Воронеж">Воронеж</button>
+            <button type="button" data-city="Пермь">Пермь</button>
+          </div>
+        </div>
+      </div>
+      <div class="top-right">
+        <a class="top-link" href="mailto:info@videocontrol-ai.ru">info@videocontrol-ai.ru</a>
+        <a class="top-link" href="tel:+78005553535">+7 (800) 555-35-35</a>
+      </div>
+    </div>
+  </div>
+
+<header class="top">
+  <div class="main-head">
+    <div class="w">
+      <a class="logo-link" href="index.html"><span class="site-brand"><img src="img/logo-camera-scan.svg" alt="" width="40" height="44"><span>Видеоконтроль<span class="site-brand-accent">.ИИ</span></span></span></a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav">☰ Меню</button>
+      <nav id="nav">
+        <a href="kak-eto-rabotaet.html">Как это работает</a>
+        <a href="sklady.html">Отрасли</a>
+        <a href="vozmozhnosti.html" aria-current="page">Возможности</a>
+        <a href="stati.html">Статьи</a>
+        <a href="o-kompanii.html">О компании</a>
+        <a href="kontakty.html">Контакты</a>
+        <a class="btn" href="brief.html">Обсудить задачу</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <article class="scenario-detail">
+    <section class="page-head">
+      <div class="w">
+        <a class="article-back" href="vozmozhnosti.html#kpp-i-pogruzka">Ко всем возможностям</a>
+        <div class="grid-12 article-intro">
+          <div class="col-7">
+            <span class="eyebrow">Складская логистика • КПП и рампы</span>
+            <h1>Распознавание номеров и контроль погрузки</h1>
+            <p class="lead">Подготовили демонстрацию видеоконтроля фуры у рампы. Сценарий связывает записи о въезде и погрузке, чтобы оператор мог восстановить ход рейса по кадрам.</p>
+          </div>
+          <div class="col-5">
+            <div class="scenario-media">
+              <!-- PLACEHOLDER: заменить на реальное видео -->
+              <video preload="metadata" src="video/vorota.mp4" poster="video/vorota-poster.jpg" controls muted playsinline aria-label="Демонстрация видеоконтроля фуры у погрузочной рампы"></video>
+              <div class="scenario-caption">Демонстрационный ролик</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="sec light">
+      <div class="w article-reading">
+        <section class="scenario-chapter">
+          <h2>Задача</h2>
+          <p>Зафиксировать прибытие транспорта, связать его с воротами погрузки и сохранить время ключевых операций. Подсчёт паллет нужен для сверки с отгрузочным заданием и требует отдельного ракурса на путь груза.</p>
+        </section>
+        <section class="scenario-chapter">
+          <h2>Что сделали в демо</h2>
+          <p>Показали фуру, стоящую у погрузочной рампы. Разметка выделяет транспорт и контролируемую зону, а рядом появляется карточка события. Пример распознавания номера можно увидеть на камере CAM‑03 в демо-приложении на главной странице.</p>
+        </section>
+        <section class="scenario-chapter">
+          <h2>Что получает оператор</h2>
+          <p>Пример записи о рейсе: номер автомобиля, время прибытия, ворота и кадр. Если включён подсчёт паллет, оператор сверяет число проходов груза с ведомостью. Передачу сведений в 1С или WMS согласуют по составу полей, идентификатору рейса и порядку разбора расхождений.</p>
+        </section>
+        <section class="scenario-chapter">
+          <h2>Что проверяем на пилоте</h2>
+          <p>Сверяем номера и время прибытия с журналом КПП, в том числе ночью и при засветке от фар. Сопоставляем подсчёт паллет с ручной ведомостью и проверяем, как система учитывает обратный выезд погрузчика и повторный проход груза.</p>
+        </section>
+        <a class="btn" href="brief.html">Обсудить задачу</a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-cols">
+      <div>
+        <a class="foot-logo" href="index.html"><span class="site-brand"><img src="img/logo-camera-scan.svg" alt="" width="40" height="44"><span>Видеоконтроль<span class="site-brand-accent">.ИИ</span></span></span></a>
+        <p class="foot-desc">Интеллектуальная система видеоаналитики и собственное приложение мониторинга для предприятий России и СНГ.</p>
+      </div>
+      <div>
+        <h4>Отрасли</h4>
+        <ul>
+          <li><a href="sklady.html">Склады и логистика</a></li>
+          <li><a href="proizvodstvo.html">Производство и цеха</a></li>
+          <li><a href="magaziny.html">Розничные магазины</a></li>
+          <li><a href="selskoe-khozyajstvo.html">Сельское хозяйство</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Платформа</h4>
+        <ul>
+          <li><a href="vozmozhnosti.html">Возможности системы</a></li>
+          <li><a href="kak-eto-rabotaet.html">Как это работает</a></li>
+          <li><a href="stati.html">Статьи и исследования</a></li>
+          <li><a href="o-kompanii.html">О компании</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Связаться с нами</h4>
+        <a class="foot-contact-link" href="tel:+78005553535">+7 (800) 555-35-35</a>
+        <a class="foot-contact-link" href="mailto:info@videocontrol-ai.ru">info@videocontrol-ai.ru</a>
+        <ul class="u-mt-16">
+          <li><a href="kontakty.html">Офисы и карта проезда</a></li>
+          <li><a href="vozmozhnosti.html">Посмотреть возможности</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">
+      <div class="foot-legal">
+        <span>© 2026 Видеоконтроль.ИИ. Все права защищены.</span>
+        <a href="politika.html">Политика обработки персональных данных</a>
+      </div>
+      <div class="foot-credits">
+        <span>Сайт разработан: [название]</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>

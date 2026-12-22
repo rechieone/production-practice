@@ -1,0 +1,79 @@
+/* Дизайн-токены админки. Повторяют палитру и геометрию основного сайта. */
+:root {
+  color-scheme: light;
+
+  --admin-font-body: "Manrope", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --admin-font-head: "Onest", "Manrope", "Segoe UI", system-ui, sans-serif;
+
+  /* Светлые секции сайта */
+  --admin-canvas: #eff5fa;
+  --admin-surface: #ffffff;
+  --admin-surface-soft: #f7fbff;
+  --admin-surface-hover: #eef6fb;
+
+  --admin-ink: #102843;
+  --admin-ink-soft: #243b52;
+  --admin-muted: #465d73;
+  --admin-muted-light: #6b8095;
+
+  --admin-border: #ccdae6;
+  --admin-border-strong: #70889e;
+
+  /* Тёмные блоки сайта */
+  --admin-navy: #10263a;
+  --admin-navy-soft: #16344d;
+  --admin-navy-line: #28465e;
+  --admin-navy-muted: #93acc5;
+
+  --admin-cyan: #08728b;
+  --admin-cyan-bright: #7de7ff;
+
+  /* Акцент светлых секций (--blue сайта в .light) */
+  --admin-brand: #075a7a;
+  --admin-brand-hover: #073f66;
+  --admin-brand-soft: #e3eff7;
+  --admin-brand-border: #c5dbe8;
+  --admin-accent-line: #4d8da9;
+
+  /* Кнопка как на сайте: тёмно-синий градиент */
+  --admin-btn-bg: linear-gradient(110deg, #103e78, #0c3652);
+  --admin-btn-bg-hover: linear-gradient(110deg, #175b9c, #195773);
+  --admin-btn-border: #3a89b0;
+  --admin-btn-border-hover: #7de7ff;
+
+  /* Тёмные карточки на светлом фоне */
+  --admin-dark-card-bg: linear-gradient(145deg, #132c45, #0b1c2e);
+  --admin-dark-card-border: #26435f;
+
+  /* Статусы и уведомления */
+  --admin-success: #0f7a55;
+  --admin-success-bg: #e6f6ef;
+  --admin-success-border: #bfe0d1;
+
+  --admin-warning: #8a5200;
+  --admin-warning-bg: #fff4dd;
+  --admin-warning-border: #ecd4a2;
+
+  --admin-danger: #9f2345;
+  --admin-danger-bg: #fceef2;
+  --admin-danger-border: #edc4d0;
+  --admin-danger-ink: #7a1632;
+
+  /* Геометрия: квадратные карточки, лёгкое скругление только у кнопок */
+  --admin-radius-sm: 2px;
+  --admin-radius-md: 4px;
+  --admin-radius-lg: 0px;
+  --admin-radius-pill: 0px;
+
+  --admin-shadow-sm: none;
+  --admin-shadow-md: none;
+  --admin-shadow-header: none;
+  --admin-ring: 0 0 0 2px rgba(7, 90, 122, 0.28);
+  --admin-ring-danger: 0 0 0 2px rgba(159, 35, 69, 0.22);
+
+  /* Каркас */
+  --admin-header-gradient: linear-gradient(100deg, #1a66bd 0%, #124b7f 52%, #2badd3 100%);
+  --admin-header-h: 64px;
+  --admin-sidebar-w: 240px;
+  --admin-ease: 0.18s ease;
+}

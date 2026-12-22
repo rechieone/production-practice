@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ИИ-видеоаналитика для складов и логистических комплексов — Видеоконтроль.ИИ</title>
+  <meta name="description" content="Система ИИ-видеонаблюдения для склада: контроль касок и жилетов (СИЗ), безопасность погрузчиков, распознавание госномеров на КПП, контроль погрузки и подсчёт паллет.">
+  <link rel="canonical" href="sklady.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Видеоконтроль.ИИ">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="ИИ-видеоаналитика для складов и логистических комплексов — Видеоконтроль.ИИ">
+  <meta property="og:description" content="Система ИИ-видеонаблюдения для склада: контроль касок и жилетов (СИЗ), безопасность погрузчиков, распознавание госномеров на КПП, контроль погрузки и подсчёт паллет.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&amp;family=Onest:wght@600..700&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="w">
+      <div class="top-left">
+        <div class="city-pick">
+          <span>Ваш город:</span>
+          <button class="city-btn" id="cityBtn" type="button" aria-controls="cityDrop" aria-expanded="false"><span class="sr-only">Выбрать город: </span><span id="cityLabel">Москва</span><span class="city-caret" aria-hidden="true">▾</span></button>
+          <div class="city-drop" id="cityDrop">
+            <button type="button" class="act" data-city="Москва">Москва</button>
+            <button type="button" data-city="Санкт-Петербург">Санкт-Петербург</button>
+            <button type="button" data-city="Уфа">Уфа</button>
+            <button type="button" data-city="Екатеринбург">Екатеринбург</button>
+            <button type="button" data-city="Казань">Казань</button>
+            <button type="button" data-city="Новосибирск">Новосибирск</button>
+            <button type="button" data-city="Оренбург">Оренбург</button>
+            <button type="button" data-city="Челябинск">Челябинск</button>
+            <button type="button" data-city="Самара">Самара</button>
+            <button type="button" data-city="Ростов-на-Дону">Ростов-на-Дону</button>
+            <button type="button" data-city="Краснодар">Краснодар</button>
+            <button type="button" data-city="Нижний Новгород">Нижний Новгород</button>
+            <button type="button" data-city="Воронеж">Воронеж</button>
+            <button type="button" data-city="Пермь">Пермь</button>
+          </div>
+        </div>
+      </div>
+      <div class="top-right">
+        <a class="top-link" href="mailto:info@videocontrol-ai.ru">info@videocontrol-ai.ru</a>
+        <a class="top-link" href="tel:+78005553535">+7 (800) 555-35-35</a>
+      </div>
+    </div>
+  </div>
+
+<header class="top">
+  <div class="main-head">
+    <div class="w">
+      <a class="logo-link" href="index.html"><span class="site-brand"><img src="img/logo-camera-scan.svg" alt="" width="40" height="44"><span>Видеоконтроль<span class="site-brand-accent">.ИИ</span></span></span></a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav">☰ Меню</button>
+      <nav id="nav">
+        <a href="kak-eto-rabotaet.html">Как это работает</a>
+        <a href="sklady.html" aria-current="page">Отрасли</a>
+        <a href="vozmozhnosti.html">Возможности</a>
+        <a href="stati.html">Статьи</a>
+        <a href="o-kompanii.html">О компании</a>
+        <a href="kontakty.html">Контакты</a>
+        <a class="btn" href="brief.html">Обсудить задачу</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="w">
+      <span class="eyebrow">Отраслевое решение • Складская логистика</span>
+      <h1>ИИ‑видеоаналитика для складов и распределительных центров</h1>
+      <p class="lead">Автоматический контроль безопасности и логистических операций от ворот КПП до стеллажного хранения: нейросеть следит за СИЗ, погрузчиками, рампами и комплектацией отгрузок 24/7.</p>
+
+      <div class="seg">
+        <a class="chip" href="sklady.html" aria-pressed="true">Склады и логистика</a>
+        <a class="chip" href="proizvodstvo.html" aria-pressed="false">Производство и цеха</a>
+        <a class="chip" href="magaziny.html" aria-pressed="false">Розничные магазины</a>
+        <a class="chip" href="selskoe-khozyajstvo.html" aria-pressed="false">Сельское хозяйство</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec light">
+    <div class="w">
+      <span class="eyebrow">Интерактивная схема объекта</span>
+      <h2>Нажмите на точку контроля на плане склада</h2>
+      <p class="u-text-muted">Посмотрите, какие события фиксируют камеры на каждом участке логистического комплекса:</p>
+
+      <div class="grid-12 u-comparison-grid">
+        <div class="col-7">
+          <div class="plan u-m-0" data-plan>
+            <img src="img/plan-sklad-realistic.jpg" alt="Вид склада сверху: КПП, погрузочные ворота, стеллажи и зона комплектации" class="u-plan-image" width="1774" height="887">
+            <button class="dot" type="button" style="left:17%;top:53%" aria-pressed="true"
+              data-title="КПП и ворота въезда"
+              data-fix="Распознавание госномеров грузового транспорта, проверка закрытия бортов и тента, фиксация времени прибытия и убытия."
+              data-help="Исключает несанкционированный въезд, автоматизирует журнал КПП и фиксирует реальное время простоя фур на территории."
+              data-kpi="Время нахождения ТС на территории, количество рейсов за смену, доля машин с нарушениями пломб/бортов.">1</button>
+            <button class="dot" type="button" style="left:51%;top:11%" aria-pressed="false"
+              data-title="Рампы погрузки и выгрузки"
+              data-fix="Контроль присутствия кладовщика, подсчёт погруженных паллет, фиксация повреждений коробов при перевалке."
+              data-help="Предотвращает пересорт, недостачу при отгрузке и спорные претензии от транспортных компаний."
+              data-kpi="Количество паллет на рейс, длительность погрузки одной фуры, число зафиксированных дефектов тары.">2</button>
+            <button class="dot" type="button" style="left:46%;top:58%" aria-pressed="false"
+              data-title="Проходы и движение погрузчиков"
+              data-fix="Контроль наличия касок и сигнальных жилетов (СИЗ), соблюдение скоростного режима и опасное сближение техники с людьми."
+              data-help="Снижает риск наезда штабелёров и погрузчиков на персонал, формирует доказательную базу для службы охраны труда."
+              data-kpi="Количество нарушений СИЗ по сменам, число опасных сближений техника-человек.">3</button>
+            <button class="dot" type="button" style="left:71.5%;top:50%" aria-pressed="false"
+              data-title="Зона стеллажного хранения и комплектации"
+              data-fix="Контроль заполненности буферных зон, выявление загромождения пожарных проходов и оставленных без присмотра грузов."
+              data-help="Помогает диспетчеру вовремя освобождать приёмку и поддерживать порядок в проходах без ручных обходов."
+              data-kpi="Процент занятости буферных зон, время устранения заторов в проходах.">4</button>
+          </div>
+        </div>
+
+        <div class="col-5">
+          <div class="grid-card tint" id="pc"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec alt industry-comparison light">
+    <div class="w">
+      <h2>Чем ИИ-видеоаналитика отличается от обычных камер</h2>
+      <div class="grid-12 u-mb-44">
+        <div class="col-6">
+          <div class="grid-card u-comparison-before">
+            <span class="badge-red">Обычное видеонаблюдение на складе</span>
+            <h3>Архив, который смотрят слишком поздно</h3>
+            <ul class="u-comparison-list u-text-muted">
+              <li>О пропаже паллеты или повреждении товара узнают только при инвентаризации;</li>
+              <li>На поиск нужного момента в 20 камерах уходит до 3–4 часов работы сотрудника СБ;</li>
+              <li>Работники снимают каски и жилеты, как только мастер уходит с рампы.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="grid-card u-comparison-after">
+            <span class="badge-blue">ИИ-видеоаналитика Видеоконтроль.ИИ</span>
+            <h3>Проактивный контроль каждой операции</h3>
+            <ul class="u-comparison-list">
+              <li>Мгновенное уведомление в едином приложении со стоп-кадром в момент нарушения;</li>
+              <li>Автоматический фото-протокол каждой погрузки и выгрузки с привязкой к номеру фуры;</li>
+              <li>Соблюдение техники безопасности и снижение потерь на складе уже в первый месяц работы.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-card navy">
+        <h2>Зачем современному складу компьютерное зрение</h2>
+        <p>Внедрение систем ИИ-видеоаналитики на складах класса A, B и C позволяет оцифровать ключевые логистические процессы без остановки работы комплекса. Программное обеспечение подключается к существующим IP-камерам по локальной сети и обрабатывает видеопоток на собственном сервере предприятия.</p>
+        <p class="u-mb-20">Интеллектуальный видеоконтроль решает сразу три группы задач: промышленную безопасность (контроль касок, жилетов и траекторий погрузчиков), сохранность товарно-материальных ценностей на рампах и контроль трудовой дисциплины персонала в течение всей смены.</p>
+        <div class="row">
+          <a class="btn" href="brief.html">Рассчитать систему для склада</a>
+          <a class="btn o" href="vozmozhnosti.html">Смотреть все сценарии</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-cols">
+      <div>
+        <a class="foot-logo" href="index.html"><span class="site-brand"><img src="img/logo-camera-scan.svg" alt="" width="40" height="44"><span>Видеоконтроль<span class="site-brand-accent">.ИИ</span></span></span></a>
+        <p class="foot-desc">Интеллектуальная система видеоаналитики и собственное приложение мониторинга для предприятий России и СНГ.</p>
+      </div>
+      <div>
+        <h4>Отрасли</h4>
+        <ul>
+          <li><a href="sklady.html">Склады и логистика</a></li>
+          <li><a href="proizvodstvo.html">Производство и цеха</a></li>
+          <li><a href="magaziny.html">Розничные магазины</a></li>
+          <li><a href="selskoe-khozyajstvo.html">Сельское хозяйство</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Платформа</h4>
+        <ul>
+          <li><a href="vozmozhnosti.html">Возможности системы</a></li>
+          <li><a href="kak-eto-rabotaet.html">Как это работает</a></li>
+          <li><a href="stati.html">Статьи и исследования</a></li>
+          <li><a href="o-kompanii.html">О компании</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Связаться с нами</h4>
+        <a class="foot-contact-link" href="tel:+78005553535">+7 (800) 555-35-35</a>
+        <a class="foot-contact-link" href="mailto:info@videocontrol-ai.ru">info@videocontrol-ai.ru</a>
+        <ul class="u-mt-16">
+          <li><a href="kontakty.html">Офисы и карта проезда</a></li>
+          <li><a href="vozmozhnosti.html">Посмотреть возможности</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">
+      <div class="foot-legal">
+        <span>© 2026 Видеоконтроль.ИИ. Все права защищены.</span>
+        <a href="politika.html">Политика обработки персональных данных</a>
+      </div>
+      <div class="foot-credits">
+        <span>Сайт разработан: [название]</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
